@@ -1,0 +1,1501 @@
+student_id,subject,topic,difficulty_level,hours_spent,attention_span,study_method,days_left_for_exam,past_performance,marks_obtained,priority_score,recommended_hours,next_best_topic
+S089,Math,Probability,4,5.7,50,Reading,33,72,67,High,5.4,Statistics
+S068,CS,AI,5,8.0,88,Reading,18,79,100,Low,6.4,Data Structures
+S057,Physics,Optics,4,5.2,82,Video Lecture,56,93,82,Medium,4.9,Thermodynamics
+S005,Economics,Finance,1,0.8,49,Notes,30,90,93,High,1.4,Microeconomics
+S050,CS,AI,5,8.0,43,Notes,15,53,50,High,6.9,Operating Systems
+S047,Economics,Macroeconomics,5,8.0,93,Mock Test,21,48,44,High,7.0,Development
+S065,Math,Calculus,4,5.9,42,Notes,20,63,62,Low,5.5,Algebra
+S098,CS,Data Structures,1,2.6,79,Mock Test,5,60,56,Medium,2.0,Operating Systems
+S055,CS,Data Structures,2,1.5,50,Video Lecture,49,60,57,Medium,3.2,Databases
+S051,Physics,Mechanics,3,4.8,87,Mock Test,7,86,95,Medium,3.9,Electromagnetism
+S053,Economics,Econometrics,3,3.8,91,Mock Test,21,51,53,Medium,4.6,Development
+S054,Physics,Waves,4,5.5,99,Mock Test,40,94,100,Low,4.9,Electromagnetism
+S003,Physics,Waves,5,7.9,81,Notes,43,44,39,Low,7.1,Electromagnetism
+S056,Physics,Optics,5,7.5,75,Practice,5,52,62,Low,7.0,Mechanics
+S055,Physics,Optics,2,1.8,60,Notes,22,51,48,Low,3.4,Waves
+S059,Physics,Thermodynamics,1,1.4,73,Notes,55,68,51,High,1.8,Electromagnetism
+S095,Math,Algebra,4,4.5,79,Video Lecture,32,43,31,Medium,5.9,Calculus
+S087,Economics,Microeconomics,5,8.0,67,Practice,36,46,55,Medium,7.1,Finance
+S080,Economics,Finance,2,4.5,72,Reading,13,88,77,High,2.6,Development
+S013,CS,Operating Systems,4,6.5,98,Video Lecture,21,48,65,Low,5.8,AI
+S004,Economics,Macroeconomics,1,0.7,97,Reading,22,70,81,High,1.8,Microeconomics
+S020,Economics,Finance,2,1.1,87,Video Lecture,19,52,54,High,3.4,Macroeconomics
+S055,Math,Algebra,3,4.9,64,Mock Test,57,42,30,Medium,4.8,Probability
+S033,Math,Calculus,4,4.5,100,Notes,33,65,52,Medium,5.5,Statistics
+S048,Math,Geometry,4,7.3,78,Notes,37,70,70,Medium,5.4,Probability
+S090,CS,Algorithms,4,5.3,43,Reading,44,55,65,Medium,5.7,Operating Systems
+S015,Economics,Development,2,3.3,91,Mock Test,6,88,100,Medium,2.6,Finance
+S062,Math,Statistics,4,6.3,86,Mock Test,8,42,53,Low,6.0,Algebra
+S050,Economics,Microeconomics,3,4.1,91,Practice,44,80,75,High,4.0,Macroeconomics
+S066,CS,Operating Systems,5,6.2,72,Video Lecture,2,91,85,High,6.2,AI
+S005,CS,AI,1,0.5,55,Video Lecture,20,90,100,Medium,1.4,Databases
+S006,CS,Databases,2,3.1,86,Notes,44,78,95,Low,2.8,AI
+S008,CS,AI,5,6.9,60,Practice,10,59,66,Low,6.8,Data Structures
+S072,Economics,Macroeconomics,4,5.6,60,Reading,22,80,72,Medium,5.2,Finance
+S076,Economics,Econometrics,4,6.6,96,Mock Test,16,65,69,Low,5.5,Finance
+S003,Physics,Thermodynamics,1,0.6,45,Mock Test,52,60,57,High,2.0,Mechanics
+S076,Economics,Econometrics,1,1.0,64,Reading,27,67,73,High,1.9,Macroeconomics
+S050,Physics,Mechanics,4,5.8,45,Notes,18,89,89,Medium,5.0,Electromagnetism
+S096,CS,Data Structures,5,8.0,88,Notes,20,46,56,Low,7.1,Operating Systems
+S076,CS,Data Structures,4,5.3,90,Video Lecture,31,50,59,Medium,5.8,Databases
+S041,Math,Statistics,5,6.7,86,Mock Test,4,56,51,High,6.9,Algebra
+S094,Physics,Optics,5,6.4,89,Video Lecture,36,74,83,High,6.5,Mechanics
+S024,CS,Operating Systems,4,5.5,67,Practice,33,58,70,Low,5.6,Data Structures
+S032,Physics,Mechanics,4,7.3,71,Notes,33,45,47,High,5.9,Optics
+S073,Physics,Waves,5,7.1,68,Practice,13,45,47,Low,7.1,Electromagnetism
+S015,CS,Algorithms,3,5.4,84,Practice,1,43,35,Low,4.7,Data Structures
+S093,CS,AI,3,2.6,54,Practice,35,42,46,Low,4.8,Data Structures
+S059,Economics,Microeconomics,3,6.0,47,Reading,23,86,100,Medium,3.9,Development
+S006,Economics,Finance,1,0.5,64,Reading,6,94,100,Low,1.3,Microeconomics
+S051,CS,Data Structures,4,6.2,41,Practice,53,71,81,Medium,5.4,AI
+S015,Physics,Optics,1,2.1,40,Mock Test,33,81,85,Medium,1.6,Electromagnetism
+S057,Math,Probability,1,1.2,82,Practice,33,67,58,Low,1.9,Calculus
+S020,Economics,Development,2,2.8,57,Reading,22,88,92,Low,2.6,Microeconomics
+S092,CS,Databases,4,6.0,47,Video Lecture,28,51,44,Low,5.8,Algorithms
+S037,CS,Algorithms,1,0.5,91,Video Lecture,31,79,85,Medium,1.6,AI
+S061,Math,Calculus,1,1.3,88,Notes,20,77,98,High,1.7,Geometry
+S092,Math,Calculus,3,5.0,71,Practice,31,68,65,High,4.2,Geometry
+S025,Economics,Finance,4,5.6,93,Notes,14,85,99,Medium,5.1,Development
+S030,Physics,Waves,4,6.7,51,Reading,47,93,100,Medium,4.9,Electromagnetism
+S037,Physics,Optics,4,5.3,45,Notes,12,89,84,High,5.0,Mechanics
+S051,Math,Geometry,1,1.2,83,Mock Test,18,67,55,High,1.9,Algebra
+S060,Math,Statistics,4,6.9,100,Practice,21,67,83,Medium,5.5,Geometry
+S055,Physics,Optics,4,6.0,68,Practice,59,70,68,Low,5.4,Electromagnetism
+S035,Math,Calculus,1,1.5,94,Practice,21,94,85,High,1.3,Geometry
+S006,CS,Operating Systems,4,4.8,43,Reading,58,95,100,High,4.9,Data Structures
+S050,CS,Algorithms,5,8.0,92,Mock Test,4,46,75,High,7.1,AI
+S038,Physics,Mechanics,1,1.0,51,Mock Test,7,73,74,High,1.7,Electromagnetism
+S097,Economics,Finance,4,6.1,95,Notes,28,76,76,Medium,5.3,Development
+S074,CS,AI,2,3.8,48,Video Lecture,28,62,61,Medium,3.2,Databases
+S004,Economics,Macroeconomics,4,6.4,83,Reading,31,79,96,Low,5.2,Microeconomics
+S077,Math,Probability,4,6.6,92,Mock Test,29,87,83,High,5.1,Algebra
+S098,CS,Data Structures,3,4.9,100,Reading,23,48,47,Low,4.6,Databases
+S074,Physics,Mechanics,3,4.9,92,Notes,46,81,75,Low,4.0,Optics
+S086,Physics,Electromagnetism,5,8.0,55,Reading,10,49,52,Medium,7.0,Thermodynamics
+S098,CS,Operating Systems,3,4.5,50,Mock Test,10,43,30,Medium,4.7,Algorithms
+S054,Math,Algebra,5,6.8,45,Video Lecture,30,44,53,High,7.1,Geometry
+S015,Economics,Macroeconomics,1,2.6,85,Reading,50,91,85,High,1.4,Development
+S036,Physics,Thermodynamics,1,0.7,82,Reading,10,62,62,High,2.0,Waves
+S092,Physics,Thermodynamics,1,1.8,53,Video Lecture,49,42,40,Low,2.4,Waves
+S071,Physics,Mechanics,5,7.2,51,Reading,6,78,85,Medium,6.4,Thermodynamics
+S072,Math,Geometry,5,8.0,72,Practice,52,69,89,Medium,6.6,Probability
+S009,CS,Algorithms,5,6.6,72,Notes,2,92,100,Low,6.2,AI
+S061,Physics,Optics,4,8.0,90,Video Lecture,52,78,96,Low,5.2,Mechanics
+S099,Physics,Thermodynamics,5,6.4,85,Practice,40,60,66,High,6.8,Electromagnetism
+S052,CS,AI,3,5.2,71,Notes,31,86,99,Medium,3.9,Data Structures
+S002,Economics,Microeconomics,3,4.1,99,Video Lecture,44,48,45,High,4.6,Econometrics
+S074,Economics,Finance,5,8.0,58,Video Lecture,4,67,67,High,6.7,Development
+S066,CS,Data Structures,5,8.0,56,Reading,36,47,59,High,7.1,Algorithms
+S085,Math,Geometry,1,0.9,78,Notes,8,84,71,Low,1.5,Calculus
+S064,Math,Probability,2,0.5,40,Practice,27,92,99,Medium,2.6,Calculus
+S066,Physics,Thermodynamics,2,0.9,62,Mock Test,35,74,68,Medium,2.9,Waves
+S024,Math,Statistics,4,5.8,41,Video Lecture,27,52,55,Low,5.8,Probability
+S097,Economics,Econometrics,4,5.5,88,Reading,50,75,74,High,5.3,Finance
+S017,Economics,Macroeconomics,4,4.5,43,Notes,7,66,47,Low,5.5,Econometrics
+S081,CS,Algorithms,2,2.8,42,Video Lecture,30,53,53,Medium,3.3,Databases
+S064,Physics,Thermodynamics,2,2.3,92,Reading,49,70,78,Low,3.0,Optics
+S024,Math,Probability,3,2.7,44,Practice,33,94,77,Medium,3.7,Algebra
+S021,Physics,Optics,1,2.4,72,Video Lecture,35,65,72,Low,1.9,Waves
+S055,CS,Data Structures,3,4.8,100,Reading,44,77,79,Low,4.1,AI
+S082,Math,Probability,5,8.0,89,Reading,50,61,58,High,6.8,Algebra
+S092,Economics,Development,5,7.8,51,Mock Test,56,61,43,Medium,6.8,Finance
+S067,Math,Algebra,2,3.3,55,Practice,53,62,57,Medium,3.2,Geometry
+S023,CS,Operating Systems,4,5.7,41,Practice,15,85,74,Low,5.1,AI
+S096,Physics,Thermodynamics,5,7.4,73,Reading,14,60,64,Low,6.8,Optics
+S098,Physics,Mechanics,4,5.4,84,Notes,58,92,100,Low,5.0,Waves
+S050,CS,AI,3,4.6,80,Video Lecture,49,88,85,Medium,3.8,Data Structures
+S069,Math,Geometry,2,3.6,71,Notes,41,50,62,Medium,3.4,Calculus
+S058,Math,Geometry,2,2.8,54,Reading,58,59,60,High,3.2,Probability
+S084,Physics,Electromagnetism,4,7.3,46,Mock Test,60,91,97,High,5.0,Mechanics
+S067,Economics,Finance,4,6.4,62,Reading,45,77,71,Low,5.3,Econometrics
+S028,Math,Geometry,2,3.0,89,Video Lecture,29,74,76,Low,2.9,Algebra
+S093,Economics,Microeconomics,1,0.9,51,Video Lecture,8,91,100,Medium,1.4,Finance
+S043,Economics,Microeconomics,1,1.5,42,Notes,27,59,53,Medium,2.0,Macroeconomics
+S017,Physics,Optics,5,7.3,94,Mock Test,3,66,66,Low,6.7,Mechanics
+S068,Economics,Finance,2,4.5,60,Reading,40,56,43,Medium,3.3,Econometrics
+S099,Physics,Waves,3,5.4,52,Notes,27,60,81,High,4.4,Optics
+S012,Math,Geometry,2,1.4,71,Notes,36,78,69,High,2.8,Algebra
+S039,CS,Databases,4,6.4,62,Notes,54,73,77,Medium,5.3,Algorithms
+S063,Math,Algebra,1,2.0,58,Notes,38,72,67,High,1.8,Calculus
+S022,CS,Operating Systems,4,6.0,58,Reading,19,86,100,Low,5.1,Databases
+S065,CS,AI,1,1.1,78,Reading,12,86,78,Low,1.5,Algorithms
+S094,Physics,Waves,5,8.0,67,Notes,4,64,73,High,6.7,Mechanics
+S084,Physics,Waves,4,5.0,66,Practice,38,73,81,Low,5.3,Mechanics
+S024,Math,Calculus,4,7.1,43,Reading,12,59,55,High,5.6,Algebra
+S043,CS,AI,1,1.1,99,Notes,12,42,56,Medium,2.4,Operating Systems
+S007,Math,Algebra,1,0.7,66,Practice,12,48,41,Low,2.2,Geometry
+S086,Math,Calculus,5,7.6,42,Mock Test,32,73,81,Medium,6.5,Probability
+S027,Economics,Development,3,3.0,77,Reading,29,78,87,Low,4.0,Macroeconomics
+S041,Economics,Finance,3,5.3,53,Video Lecture,5,48,51,High,4.6,Macroeconomics
+S051,Physics,Thermodynamics,4,6.3,53,Video Lecture,44,87,86,Low,5.1,Electromagnetism
+S090,CS,Operating Systems,4,7.2,93,Reading,27,67,78,Medium,5.5,AI
+S059,Math,Probability,1,2.1,99,Mock Test,9,92,100,Medium,1.4,Statistics
+S087,CS,Algorithms,3,3.9,56,Video Lecture,29,64,63,Medium,4.3,Operating Systems
+S017,Math,Statistics,5,7.0,58,Mock Test,31,69,88,High,6.6,Probability
+S056,Math,Probability,4,5.4,86,Notes,17,71,84,Medium,5.4,Geometry
+S095,Math,Geometry,2,2.2,93,Mock Test,25,88,67,Medium,2.6,Statistics
+S083,CS,Operating Systems,1,2.6,75,Mock Test,6,82,95,Medium,1.6,Data Structures
+S022,CS,AI,2,1.9,40,Reading,56,82,77,High,2.8,Data Structures
+S067,Math,Geometry,1,1.0,41,Mock Test,40,45,48,Low,2.3,Statistics
+S023,Math,Geometry,4,6.8,40,Video Lecture,51,93,100,Medium,4.9,Probability
+S097,CS,Algorithms,5,8.0,63,Reading,20,77,76,Medium,6.5,Databases
+S004,CS,Algorithms,3,5.5,97,Practice,41,62,60,High,4.4,Operating Systems
+S021,CS,Data Structures,2,2.9,78,Reading,46,67,62,Low,3.1,Operating Systems
+S073,CS,AI,3,4.6,78,Practice,55,85,97,High,3.9,Databases
+S053,Math,Probability,5,8.0,40,Mock Test,5,79,97,Low,6.4,Geometry
+S007,Math,Probability,2,3.5,72,Notes,38,86,100,Low,2.7,Statistics
+S021,Physics,Waves,2,3.1,64,Reading,12,72,74,Low,3.0,Electromagnetism
+S085,Physics,Waves,3,2.7,63,Mock Test,47,85,76,High,3.9,Thermodynamics
+S021,Physics,Mechanics,2,3.7,85,Reading,43,91,100,Medium,2.6,Waves
+S094,Math,Geometry,4,6.9,54,Practice,49,91,100,Low,5.0,Calculus
+S072,Physics,Mechanics,4,5.2,69,Mock Test,22,76,75,Medium,5.3,Electromagnetism
+S013,Math,Geometry,3,4.2,84,Reading,50,71,77,High,4.2,Algebra
+S006,Math,Geometry,1,1.7,46,Mock Test,3,88,78,Medium,1.4,Algebra
+S020,Math,Algebra,5,7.4,94,Practice,2,53,63,Medium,6.9,Geometry
+S094,Economics,Development,2,5.3,47,Reading,24,92,100,Medium,2.6,Finance
+S096,CS,Operating Systems,3,4.7,50,Video Lecture,60,91,100,Low,3.8,Databases
+S016,CS,Algorithms,2,3.4,100,Notes,17,95,85,High,2.5,Data Structures
+S085,CS,Operating Systems,3,4.2,83,Mock Test,53,55,69,High,4.5,Data Structures
+S076,CS,AI,4,5.4,95,Practice,14,44,38,Medium,5.9,Operating Systems
+S042,CS,Databases,1,3.2,78,Reading,8,50,45,Medium,2.2,Algorithms
+S097,Physics,Electromagnetism,5,7.0,80,Video Lecture,28,90,85,High,6.2,Mechanics
+S030,Physics,Mechanics,1,0.5,60,Reading,30,83,81,Medium,1.5,Waves
+S090,Physics,Thermodynamics,4,8.0,43,Notes,35,87,100,High,5.1,Optics
+S034,Physics,Waves,3,5.6,61,Notes,51,45,45,High,4.7,Mechanics
+S057,Math,Algebra,4,5.3,100,Practice,20,62,64,Low,5.6,Calculus
+S079,Math,Geometry,1,0.5,64,Reading,45,63,65,Medium,1.9,Probability
+S034,CS,Operating Systems,3,3.6,81,Video Lecture,3,94,100,High,3.7,Databases
+S070,Math,Geometry,5,7.0,55,Reading,35,73,73,Low,6.5,Statistics
+S060,Economics,Finance,2,3.6,78,Practice,8,63,73,Low,3.1,Microeconomics
+S001,Economics,Econometrics,1,2.2,58,Notes,20,73,71,Medium,1.7,Development
+S025,Physics,Thermodynamics,5,7.1,93,Video Lecture,36,64,65,Low,6.7,Optics
+S027,Economics,Finance,3,5.3,42,Notes,49,72,65,Low,4.2,Microeconomics
+S076,Math,Calculus,3,5.6,63,Practice,57,77,99,Medium,4.1,Algebra
+S030,CS,Data Structures,3,3.3,85,Reading,9,62,56,Low,4.4,Databases
+S059,Economics,Microeconomics,4,6.9,44,Video Lecture,13,94,100,High,4.9,Development
+S069,Physics,Mechanics,3,4.3,98,Mock Test,2,77,92,Low,4.1,Thermodynamics
+S064,CS,Databases,4,7.1,96,Video Lecture,50,64,55,Medium,5.5,Operating Systems
+S025,Physics,Optics,3,4.9,45,Practice,1,50,67,Medium,4.6,Mechanics
+S048,Economics,Finance,5,8.0,43,Notes,42,93,100,Medium,6.1,Microeconomics
+S048,Math,Probability,1,3.1,52,Practice,30,46,47,Medium,2.3,Statistics
+S029,CS,Operating Systems,5,8.0,74,Video Lecture,54,94,91,High,6.1,Algorithms
+S057,Economics,Development,1,1.4,43,Notes,60,48,35,High,2.2,Finance
+S079,Physics,Optics,2,3.9,92,Notes,24,46,52,Medium,3.5,Mechanics
+S081,Math,Algebra,5,6.6,46,Reading,31,68,73,Medium,6.6,Calculus
+S026,Economics,Development,4,5.6,49,Notes,37,90,83,High,5.0,Econometrics
+S096,CS,AI,2,0.9,41,Reading,38,46,50,High,3.5,Algorithms
+S079,CS,Operating Systems,4,6.1,94,Notes,15,65,68,Low,5.5,AI
+S099,Economics,Microeconomics,1,0.5,95,Notes,6,50,47,Low,2.2,Development
+S086,Physics,Thermodynamics,5,7.3,85,Practice,39,40,60,Low,7.2,Optics
+S010,Economics,Finance,2,2.2,48,Notes,2,90,94,High,2.6,Macroeconomics
+S086,Economics,Econometrics,1,0.8,64,Video Lecture,39,42,30,Medium,2.4,Finance
+S002,CS,Operating Systems,3,5.3,88,Notes,21,91,78,High,3.8,Algorithms
+S090,Math,Probability,5,7.1,87,Reading,29,59,52,High,6.8,Calculus
+S074,Math,Statistics,4,6.0,56,Video Lecture,34,69,76,High,5.4,Geometry
+S096,CS,AI,5,8.0,42,Notes,19,76,79,Medium,6.5,Algorithms
+S056,Economics,Microeconomics,1,1.6,88,Reading,54,44,60,High,2.3,Development
+S017,Economics,Finance,4,7.3,48,Notes,44,45,44,Medium,5.9,Microeconomics
+S001,Physics,Waves,4,4.3,86,Video Lecture,12,94,99,Medium,4.9,Optics
+S085,Economics,Microeconomics,1,1.6,80,Video Lecture,29,94,95,Low,1.3,Finance
+S057,Math,Probability,3,4.0,69,Reading,16,84,81,High,3.9,Algebra
+S046,Economics,Macroeconomics,5,6.1,59,Video Lecture,22,71,63,High,6.6,Finance
+S060,CS,Operating Systems,5,5.1,97,Mock Test,27,51,58,Medium,7.0,Data Structures
+S055,CS,Algorithms,5,7.6,56,Video Lecture,38,44,49,High,7.1,Databases
+S068,CS,Data Structures,3,4.3,79,Video Lecture,12,58,52,Medium,4.4,Databases
+S057,CS,Databases,2,3.7,50,Practice,10,41,47,High,3.6,Data Structures
+S001,CS,Data Structures,4,6.3,43,Practice,6,41,43,High,6.0,Operating Systems
+S090,Math,Algebra,3,4.2,61,Mock Test,26,43,54,High,4.7,Geometry
+S066,Economics,Development,2,2.5,66,Practice,48,65,83,Medium,3.1,Microeconomics
+S100,CS,Databases,3,6.1,92,Mock Test,57,61,74,High,4.4,AI
+S091,CS,AI,3,4.4,42,Mock Test,10,83,96,High,3.9,Algorithms
+S057,CS,AI,5,7.3,55,Notes,38,68,86,Medium,6.6,Databases
+S010,Economics,Macroeconomics,3,4.2,95,Video Lecture,20,47,59,Low,4.7,Microeconomics
+S055,Economics,Development,5,8.0,96,Mock Test,53,43,30,Low,7.1,Finance
+S068,Physics,Electromagnetism,1,1.8,94,Notes,29,79,73,Medium,1.6,Optics
+S009,Economics,Finance,1,1.7,87,Reading,28,75,76,Low,1.7,Econometrics
+S064,Physics,Electromagnetism,4,5.7,57,Practice,29,86,93,Low,5.1,Mechanics
+S021,Math,Geometry,1,3.9,47,Notes,18,78,82,High,1.6,Algebra
+S011,CS,AI,5,7.5,91,Mock Test,25,53,70,High,6.9,Algorithms
+S099,Economics,Microeconomics,2,2.7,47,Reading,16,81,90,Medium,2.8,Development
+S051,Physics,Waves,1,2.8,79,Mock Test,10,51,55,High,2.2,Optics
+S064,CS,Databases,4,5.1,74,Reading,21,95,100,High,4.9,AI
+S053,CS,Algorithms,3,3.7,100,Practice,32,90,100,Low,3.8,Data Structures
+S050,CS,AI,5,7.7,60,Notes,34,59,79,Low,6.8,Databases
+S051,CS,Operating Systems,2,4.6,72,Video Lecture,49,88,100,High,2.6,Algorithms
+S001,CS,Databases,3,6.5,42,Mock Test,25,65,44,High,4.3,Operating Systems
+S032,CS,AI,3,5.6,81,Reading,57,47,38,Medium,4.7,Algorithms
+S027,Physics,Optics,5,8.0,78,Notes,53,59,58,Medium,6.8,Thermodynamics
+S074,CS,Operating Systems,5,8.0,74,Practice,40,87,100,Medium,6.3,Data Structures
+S028,Economics,Econometrics,2,1.8,65,Reading,1,73,72,Low,2.9,Microeconomics
+S003,Economics,Finance,1,2.0,47,Reading,60,86,58,Medium,1.5,Microeconomics
+S031,Physics,Thermodynamics,5,7.2,67,Video Lecture,19,92,100,Low,6.2,Electromagnetism
+S001,CS,Algorithms,5,7.9,76,Video Lecture,47,64,59,Medium,6.7,Data Structures
+S026,CS,AI,2,3.2,84,Video Lecture,35,94,92,Medium,2.5,Data Structures
+S086,CS,Operating Systems,3,4.2,63,Reading,32,45,44,Low,4.7,Algorithms
+S072,Physics,Waves,4,7.0,46,Notes,2,72,65,Low,5.4,Optics
+S060,Economics,Development,5,7.0,83,Video Lecture,43,90,78,Low,6.2,Macroeconomics
+S062,Math,Algebra,3,4.7,96,Reading,38,61,69,Low,4.4,Calculus
+S060,Physics,Mechanics,4,6.4,95,Mock Test,2,66,48,Low,5.5,Electromagnetism
+S037,CS,AI,2,2.9,63,Video Lecture,37,69,55,Medium,3.0,Algorithms
+S076,CS,Data Structures,1,2.6,94,Reading,12,55,62,Low,2.1,Algorithms
+S010,Physics,Electromagnetism,3,4.0,55,Practice,45,50,53,Medium,4.6,Mechanics
+S049,Economics,Development,4,4.6,81,Practice,15,54,52,High,5.7,Finance
+S015,Physics,Waves,4,5.2,51,Video Lecture,51,94,100,High,4.9,Electromagnetism
+S062,Economics,Econometrics,4,4.2,45,Video Lecture,28,56,56,High,5.7,Microeconomics
+S045,Economics,Microeconomics,3,2.6,99,Mock Test,34,91,81,High,3.8,Development
+S066,Economics,Development,3,3.5,98,Notes,34,61,55,High,4.4,Econometrics
+S075,Economics,Macroeconomics,4,8.0,59,Mock Test,52,76,80,Medium,5.3,Development
+S065,Economics,Econometrics,5,5.7,56,Video Lecture,32,83,90,Medium,6.3,Macroeconomics
+S040,Economics,Macroeconomics,3,3.4,59,Video Lecture,13,77,65,Medium,4.1,Econometrics
+S099,Economics,Development,4,7.9,73,Notes,6,82,93,High,5.2,Macroeconomics
+S043,CS,Algorithms,2,3.1,48,Notes,15,88,91,Low,2.6,AI
+S036,Physics,Optics,1,1.4,42,Mock Test,29,75,75,Medium,1.7,Waves
+S070,Economics,Econometrics,4,7.0,96,Notes,55,52,64,High,5.8,Development
+S100,CS,Algorithms,3,3.9,58,Practice,12,71,72,Medium,4.2,Data Structures
+S026,Physics,Mechanics,3,5.1,48,Reading,37,66,72,High,4.3,Optics
+S021,Economics,Finance,3,5.6,74,Notes,15,92,87,Low,3.8,Development
+S039,Physics,Thermodynamics,1,3.2,65,Practice,2,78,80,Low,1.6,Electromagnetism
+S043,Economics,Development,3,5.1,69,Notes,18,41,39,Medium,4.8,Macroeconomics
+S095,Math,Probability,4,3.9,59,Reading,11,72,92,Low,5.4,Algebra
+S087,Math,Calculus,4,6.0,77,Notes,12,44,35,Low,5.9,Geometry
+S002,Math,Statistics,4,5.9,55,Video Lecture,5,45,49,High,5.9,Probability
+S008,Math,Statistics,5,6.9,81,Mock Test,52,53,48,High,6.9,Calculus
+S082,Math,Geometry,2,2.9,93,Reading,58,40,37,High,3.6,Calculus
+S058,CS,Databases,2,3.5,72,Reading,12,75,77,High,2.9,Operating Systems
+S082,CS,Data Structures,3,3.5,78,Mock Test,17,81,79,Low,4.0,Algorithms
+S068,Math,Probability,3,4.2,86,Practice,53,51,56,Low,4.6,Statistics
+S034,Economics,Econometrics,4,4.5,77,Mock Test,1,55,46,Medium,5.7,Macroeconomics
+S068,Physics,Waves,3,5.4,80,Reading,3,53,52,Medium,4.5,Optics
+S002,CS,Databases,5,8.0,78,Video Lecture,48,63,56,High,6.7,Algorithms
+S050,Math,Probability,5,6.7,76,Practice,53,81,84,Medium,6.4,Calculus
+S020,Math,Algebra,2,3.1,66,Reading,47,50,48,High,3.4,Calculus
+S099,Physics,Waves,1,1.4,75,Mock Test,15,75,70,Low,1.7,Electromagnetism
+S031,Math,Statistics,2,2.2,56,Mock Test,14,40,54,Medium,3.6,Calculus
+S068,CS,Algorithms,4,8.0,40,Reading,3,51,64,Low,5.8,AI
+S009,Economics,Econometrics,1,1.9,91,Reading,13,61,66,Low,2.0,Finance
+S020,CS,AI,5,7.2,77,Video Lecture,13,53,45,High,6.9,Algorithms
+S031,Physics,Optics,5,7.9,60,Practice,40,94,85,High,6.1,Thermodynamics
+S017,Physics,Optics,3,4.4,76,Mock Test,58,75,79,Medium,4.1,Mechanics
+S093,Economics,Development,5,8.0,77,Notes,28,53,69,Low,6.9,Finance
+S090,CS,Databases,4,5.9,58,Notes,9,43,48,Medium,5.9,Operating Systems
+S061,Economics,Microeconomics,4,7.4,67,Practice,30,72,86,High,5.4,Econometrics
+S016,CS,Databases,2,2.2,41,Reading,59,81,85,High,2.8,Algorithms
+S054,Economics,Microeconomics,4,4.7,78,Mock Test,43,82,81,Low,5.2,Finance
+S029,Economics,Macroeconomics,3,3.9,99,Notes,2,74,80,Low,4.1,Finance
+S095,Economics,Finance,2,4.6,64,Mock Test,37,56,69,Medium,3.3,Macroeconomics
+S050,CS,Databases,1,2.2,48,Reading,6,82,100,High,1.6,AI
+S049,Economics,Finance,2,4.2,73,Practice,7,69,63,High,3.0,Econometrics
+S026,Economics,Development,3,3.4,92,Reading,22,46,43,Medium,4.7,Finance
+S036,Math,Algebra,4,7.6,55,Mock Test,55,92,92,Medium,5.0,Geometry
+S048,Economics,Microeconomics,3,3.9,72,Practice,55,91,87,Low,3.8,Econometrics
+S058,Physics,Electromagnetism,4,8.0,56,Video Lecture,41,45,48,High,5.9,Waves
+S035,Math,Algebra,5,8.0,58,Mock Test,16,60,80,High,6.8,Calculus
+S056,CS,Data Structures,5,7.6,41,Video Lecture,45,52,51,Low,7.0,Databases
+S034,Physics,Thermodynamics,1,0.7,85,Notes,29,61,72,High,2.0,Electromagnetism
+S064,Economics,Finance,3,2.5,96,Reading,11,54,62,High,4.5,Econometrics
+S006,CS,Data Structures,4,6.9,68,Practice,8,60,67,Low,5.6,Algorithms
+S024,Physics,Thermodynamics,1,1.6,87,Video Lecture,46,45,57,Low,2.3,Waves
+S050,CS,Data Structures,5,8.0,44,Notes,53,81,77,Medium,6.4,Operating Systems
+S056,Economics,Development,2,3.3,96,Notes,23,80,75,High,2.8,Macroeconomics
+S068,Math,Algebra,2,2.3,47,Reading,54,58,64,Low,3.2,Probability
+S046,Physics,Thermodynamics,5,8.0,57,Practice,42,69,72,Medium,6.6,Waves
+S082,Economics,Microeconomics,3,4.0,67,Notes,36,65,66,High,4.3,Development
+S068,Math,Statistics,4,6.9,90,Video Lecture,20,54,55,Medium,5.7,Calculus
+S016,Physics,Waves,1,2.2,51,Notes,58,93,100,High,1.3,Thermodynamics
+S018,CS,Algorithms,3,6.0,94,Reading,20,49,69,Medium,4.6,Data Structures
+S057,Physics,Waves,2,2.8,57,Practice,38,60,48,Medium,3.2,Electromagnetism
+S018,Math,Calculus,1,0.5,89,Video Lecture,16,48,36,Medium,2.2,Algebra
+S020,Math,Geometry,4,6.9,80,Reading,21,58,78,High,5.6,Algebra
+S003,CS,Databases,1,0.9,88,Mock Test,53,63,58,High,1.9,AI
+S023,Economics,Macroeconomics,4,6.9,60,Video Lecture,29,49,59,High,5.8,Development
+S099,CS,Algorithms,3,4.2,52,Mock Test,43,40,49,Low,4.8,Data Structures
+S051,CS,Algorithms,1,1.5,48,Reading,37,69,68,Medium,1.8,AI
+S066,CS,Databases,1,1.9,50,Practice,11,84,76,Low,1.5,AI
+S022,CS,AI,1,2.8,68,Practice,17,57,61,Medium,2.1,Algorithms
+S058,Physics,Optics,2,2.8,44,Notes,15,66,74,Medium,3.1,Waves
+S058,Physics,Waves,4,6.0,61,Video Lecture,20,47,51,Low,5.9,Mechanics
+S027,Economics,Finance,1,2.0,45,Reading,34,91,100,Low,1.4,Macroeconomics
+S078,Economics,Microeconomics,2,1.4,63,Mock Test,56,57,68,Medium,3.3,Macroeconomics
+S029,CS,Databases,5,8.0,41,Video Lecture,13,61,66,Low,6.8,Operating Systems
+S021,CS,Algorithms,1,3.3,79,Video Lecture,55,53,66,Low,2.1,AI
+S059,Math,Calculus,3,6.3,97,Reading,49,95,81,Medium,3.7,Probability
+S056,Economics,Econometrics,5,8.0,45,Practice,52,81,100,High,6.4,Macroeconomics
+S085,Physics,Waves,4,3.6,65,Reading,36,76,50,Medium,5.3,Electromagnetism
+S078,Physics,Waves,2,4.6,49,Practice,59,75,84,Medium,2.9,Thermodynamics
+S029,CS,Data Structures,3,1.1,57,Practice,60,50,45,High,4.6,AI
+S064,Economics,Econometrics,4,6.0,46,Reading,22,52,68,Medium,5.8,Finance
+S074,Economics,Econometrics,1,3.7,70,Video Lecture,39,48,38,Low,2.2,Microeconomics
+S068,Physics,Mechanics,1,1.7,59,Mock Test,12,43,34,High,2.3,Electromagnetism
+S080,Economics,Microeconomics,2,3.8,56,Notes,2,63,57,High,3.1,Finance
+S005,Math,Probability,3,4.6,59,Practice,35,56,76,High,4.5,Geometry
+S065,CS,Databases,1,0.5,74,Mock Test,17,48,36,High,2.2,Algorithms
+S004,Physics,Electromagnetism,4,8.0,52,Practice,55,42,56,Low,6.0,Waves
+S073,CS,Databases,4,5.5,87,Reading,60,79,83,Low,5.2,Operating Systems
+S065,CS,AI,5,7.5,67,Video Lecture,44,86,94,Low,6.3,Data Structures
+S032,CS,Databases,3,4.5,85,Mock Test,33,54,54,Medium,4.5,AI
+S076,CS,Data Structures,5,8.0,86,Mock Test,30,92,85,Low,6.2,AI
+S087,Physics,Optics,2,2.5,80,Reading,33,48,71,Low,3.4,Waves
+S057,Economics,Macroeconomics,2,2.4,81,Notes,37,86,94,Low,2.7,Finance
+S041,CS,Algorithms,2,4.2,99,Mock Test,40,83,93,Medium,2.7,Data Structures
+S062,Economics,Macroeconomics,5,6.4,54,Reading,48,63,62,High,6.7,Development
+S088,Math,Calculus,3,4.5,92,Mock Test,15,60,66,High,4.4,Probability
+S053,Physics,Mechanics,4,5.0,52,Video Lecture,41,40,40,Low,6.0,Electromagnetism
+S046,Math,Statistics,1,2.0,90,Notes,57,46,56,Low,2.3,Probability
+S045,Economics,Finance,3,4.6,94,Reading,55,71,64,Low,4.2,Macroeconomics
+S095,CS,AI,1,2.0,72,Reading,32,80,66,High,1.6,Algorithms
+S071,CS,Data Structures,2,4.0,53,Mock Test,52,56,54,High,3.3,AI
+S068,CS,AI,5,6.7,43,Notes,3,89,92,Medium,6.2,Operating Systems
+S044,Math,Statistics,5,7.1,97,Notes,22,57,70,Medium,6.9,Algebra
+S059,Economics,Finance,2,2.4,99,Notes,36,94,71,High,2.5,Macroeconomics
+S061,Physics,Thermodynamics,1,2.6,86,Reading,13,82,80,Low,1.6,Waves
+S027,Physics,Mechanics,4,4.6,92,Video Lecture,4,61,65,Medium,5.6,Optics
+S009,Math,Geometry,5,6.9,93,Mock Test,51,46,56,Medium,7.1,Algebra
+S010,Physics,Mechanics,3,4.4,75,Mock Test,42,72,68,High,4.2,Thermodynamics
+S067,Math,Probability,4,4.7,83,Reading,21,82,72,High,5.2,Statistics
+S090,Physics,Electromagnetism,5,7.3,100,Notes,46,51,59,Low,7.0,Waves
+S003,Physics,Thermodynamics,5,6.6,75,Video Lecture,40,89,100,Low,6.2,Optics
+S054,Economics,Macroeconomics,3,5.6,55,Notes,27,70,47,Medium,4.2,Microeconomics
+S069,Math,Probability,3,4.4,87,Notes,53,64,57,Low,4.3,Geometry
+S075,Math,Statistics,1,0.5,40,Notes,42,76,85,High,1.7,Geometry
+S025,Economics,Econometrics,4,5.0,70,Practice,36,53,50,Medium,5.7,Finance
+S048,Economics,Econometrics,2,2.2,60,Notes,36,49,41,Low,3.4,Microeconomics
+S001,CS,Databases,4,5.0,94,Video Lecture,50,56,71,High,5.7,AI
+S035,CS,Data Structures,1,2.5,59,Practice,4,63,56,Low,1.9,AI
+S007,CS,Databases,2,4.3,87,Reading,19,75,68,Low,2.9,Data Structures
+S004,Math,Geometry,2,2.4,79,Reading,37,52,51,High,3.4,Algebra
+S012,CS,Operating Systems,1,2.6,53,Notes,16,64,61,High,1.9,AI
+S033,Math,Probability,3,3.8,95,Practice,38,53,52,Medium,4.5,Geometry
+S076,Math,Geometry,3,4.2,76,Practice,8,95,95,High,3.7,Statistics
+S060,Physics,Mechanics,4,6.8,75,Practice,50,80,84,Low,5.2,Electromagnetism
+S097,CS,AI,3,4.6,62,Mock Test,28,40,29,Low,4.8,Operating Systems
+S014,Physics,Electromagnetism,3,4.2,40,Practice,49,84,88,Medium,3.9,Waves
+S052,Math,Geometry,3,5.5,97,Mock Test,60,93,100,Low,3.7,Statistics
+S012,Economics,Econometrics,1,1.7,54,Reading,14,48,56,Medium,2.2,Finance
+S028,Economics,Microeconomics,4,5.6,92,Reading,52,54,53,Low,5.7,Econometrics
+S089,Math,Geometry,1,3.0,82,Notes,40,90,83,Medium,1.4,Calculus
+S097,Economics,Development,3,4.8,91,Video Lecture,9,92,76,Medium,3.8,Finance
+S098,Math,Probability,5,7.6,88,Mock Test,29,62,62,Medium,6.8,Statistics
+S053,Physics,Mechanics,1,2.9,73,Video Lecture,9,71,79,High,1.8,Thermodynamics
+S084,Math,Calculus,3,4.5,95,Practice,56,59,91,Medium,4.4,Probability
+S092,Physics,Thermodynamics,3,5.0,47,Practice,37,53,55,High,4.5,Waves
+S002,Physics,Waves,3,4.1,55,Mock Test,3,56,72,Medium,4.5,Optics
+S088,Physics,Thermodynamics,4,6.8,64,Video Lecture,8,95,100,High,4.9,Electromagnetism
+S071,Math,Algebra,2,3.8,68,Video Lecture,49,55,47,Medium,3.3,Probability
+S081,Math,Algebra,1,0.5,66,Video Lecture,50,62,60,Medium,2.0,Probability
+S023,CS,Databases,1,2.5,60,Practice,56,77,76,Medium,1.7,Operating Systems
+S049,Economics,Econometrics,4,5.2,83,Video Lecture,19,50,52,High,5.8,Macroeconomics
+S005,Economics,Finance,4,6.7,47,Practice,48,56,46,Medium,5.7,Development
+S055,Economics,Development,3,3.4,91,Mock Test,16,68,63,Medium,4.2,Microeconomics
+S063,Physics,Mechanics,5,6.9,51,Video Lecture,40,77,74,High,6.5,Electromagnetism
+S028,Math,Statistics,3,4.7,61,Notes,36,54,54,Medium,4.5,Probability
+S043,CS,Data Structures,1,1.6,92,Mock Test,23,70,53,Low,1.8,Databases
+S087,CS,Data Structures,4,4.8,81,Notes,3,52,53,Medium,5.8,Algorithms
+S051,Physics,Electromagnetism,1,0.7,88,Practice,55,57,58,High,2.1,Waves
+S061,Physics,Thermodynamics,5,8.0,44,Mock Test,30,72,68,High,6.6,Mechanics
+S090,Math,Calculus,5,7.4,65,Notes,45,81,87,Low,6.4,Statistics
+S055,CS,Databases,2,2.1,69,Mock Test,13,48,55,Medium,3.4,Operating Systems
+S041,CS,Algorithms,5,7.2,84,Video Lecture,39,55,64,Medium,6.9,AI
+S046,Math,Calculus,3,2.9,88,Mock Test,45,76,71,Low,4.1,Probability
+S053,Physics,Thermodynamics,2,3.3,60,Notes,52,68,67,Medium,3.0,Mechanics
+S010,Physics,Waves,1,0.5,65,Notes,24,90,78,High,1.4,Thermodynamics
+S092,Physics,Electromagnetism,2,1.6,46,Video Lecture,16,44,40,Low,3.5,Optics
+S065,Physics,Mechanics,5,8.0,96,Reading,55,81,92,High,6.4,Electromagnetism
+S053,CS,Algorithms,4,4.0,77,Notes,34,45,39,Medium,5.9,Data Structures
+S044,Economics,Development,4,6.6,87,Notes,30,84,87,Medium,5.1,Finance
+S095,Physics,Electromagnetism,1,1.8,42,Notes,15,93,83,Medium,1.3,Thermodynamics
+S041,Economics,Econometrics,2,1.8,72,Reading,32,42,36,Low,3.6,Microeconomics
+S089,Math,Algebra,3,4.2,74,Video Lecture,2,77,89,Low,4.1,Statistics
+S077,CS,Operating Systems,3,5.2,91,Practice,25,74,80,Low,4.1,Data Structures
+S095,CS,Data Structures,5,8.0,53,Video Lecture,19,45,48,Medium,7.1,Operating Systems
+S023,Math,Algebra,2,2.7,45,Reading,31,73,73,Medium,2.9,Statistics
+S015,Economics,Development,5,5.9,72,Reading,20,91,100,High,6.2,Microeconomics
+S071,CS,Operating Systems,4,6.0,48,Practice,5,56,75,Medium,5.7,Data Structures
+S049,Physics,Electromagnetism,1,0.5,47,Video Lecture,20,65,72,Medium,1.9,Mechanics
+S034,Economics,Macroeconomics,4,6.8,83,Video Lecture,51,63,72,Medium,5.5,Finance
+S058,Physics,Mechanics,2,1.6,44,Notes,30,62,78,Medium,3.2,Thermodynamics
+S091,Math,Algebra,2,4.2,85,Notes,56,88,100,Low,2.6,Probability
+S016,Economics,Econometrics,4,5.6,81,Video Lecture,56,48,45,Low,5.8,Macroeconomics
+S086,Physics,Electromagnetism,2,2.7,68,Video Lecture,12,63,71,High,3.1,Waves
+S055,CS,Operating Systems,5,8.0,76,Reading,23,88,94,Low,6.2,Data Structures
+S040,Economics,Econometrics,1,2.6,56,Video Lecture,44,94,96,Low,1.3,Finance
+S052,Math,Algebra,1,1.2,85,Video Lecture,52,92,95,Low,1.4,Geometry
+S041,Math,Statistics,4,6.3,88,Notes,26,83,94,Medium,5.1,Algebra
+S026,Math,Probability,4,6.8,69,Reading,10,55,56,Medium,5.7,Geometry
+S077,Math,Statistics,4,6.4,94,Practice,23,59,45,Medium,5.6,Geometry
+S028,Economics,Macroeconomics,2,3.4,95,Reading,10,58,71,Medium,3.2,Finance
+S098,Math,Geometry,4,6.9,42,Notes,51,41,42,Medium,6.0,Probability
+S064,Economics,Macroeconomics,4,6.0,64,Video Lecture,52,43,45,Low,5.9,Econometrics
+S007,Math,Algebra,1,2.3,92,Mock Test,49,48,54,High,2.2,Probability
+S098,Math,Probability,2,3.9,57,Notes,26,55,59,Low,3.3,Geometry
+S032,CS,Databases,1,2.2,87,Mock Test,45,55,56,Low,2.1,Algorithms
+S005,Physics,Electromagnetism,3,5.3,71,Reading,38,41,28,Medium,4.8,Mechanics
+S098,Physics,Thermodynamics,3,3.5,79,Notes,47,70,68,Medium,4.2,Optics
+S057,Math,Geometry,5,8.0,73,Practice,42,48,57,Medium,7.0,Probability
+S072,CS,Algorithms,2,4.4,100,Notes,1,74,76,Low,2.9,Data Structures
+S044,Physics,Electromagnetism,5,6.5,70,Notes,55,41,56,Medium,7.2,Optics
+S095,Math,Algebra,2,2.2,63,Practice,60,76,94,Medium,2.9,Statistics
+S007,Economics,Microeconomics,2,2.8,64,Reading,27,71,73,Low,3.0,Macroeconomics
+S048,CS,AI,5,6.9,98,Mock Test,43,46,21,Medium,7.1,Databases
+S045,Physics,Mechanics,2,3.4,72,Video Lecture,29,63,59,Medium,3.1,Thermodynamics
+S081,Math,Statistics,5,7.1,65,Video Lecture,50,84,75,Medium,6.3,Geometry
+S027,CS,Data Structures,2,1.7,84,Practice,30,62,69,High,3.2,Databases
+S030,Physics,Mechanics,1,0.5,81,Notes,5,78,75,High,1.6,Optics
+S040,Economics,Finance,3,3.4,63,Practice,38,53,57,Medium,4.5,Microeconomics
+S009,Math,Calculus,5,7.4,45,Mock Test,32,90,85,High,6.2,Geometry
+S098,Physics,Waves,3,3.8,65,Notes,42,87,78,Medium,3.9,Thermodynamics
+S085,Physics,Electromagnetism,1,2.7,43,Practice,29,67,72,High,1.9,Waves
+S020,CS,Algorithms,2,1.4,93,Notes,18,43,37,Low,3.5,Data Structures
+S018,Physics,Optics,4,5.3,94,Reading,37,83,81,Low,5.1,Thermodynamics
+S100,CS,Algorithms,3,4.2,75,Reading,25,87,91,High,3.9,Databases
+S085,CS,Operating Systems,2,3.8,69,Reading,7,79,90,Medium,2.8,Algorithms
+S094,Math,Algebra,1,1.0,81,Reading,39,40,24,Medium,2.4,Geometry
+S021,CS,AI,3,4.5,81,Mock Test,28,91,82,Medium,3.8,Algorithms
+S046,Math,Algebra,1,2.7,49,Mock Test,11,44,44,Medium,2.3,Calculus
+S087,Economics,Development,4,8.0,50,Reading,38,82,98,Medium,5.2,Macroeconomics
+S090,Math,Algebra,1,1.3,55,Reading,2,71,70,High,1.8,Geometry
+S096,Physics,Electromagnetism,1,1.5,62,Reading,34,73,73,Low,1.7,Optics
+S052,CS,Algorithms,2,4.3,53,Notes,55,48,50,Medium,3.4,Operating Systems
+S041,Economics,Finance,1,1.1,65,Reading,5,61,58,Medium,2.0,Econometrics
+S023,Economics,Finance,3,4.0,43,Reading,45,93,87,High,3.7,Microeconomics
+S036,Math,Algebra,4,6.8,83,Practice,53,79,75,Medium,5.2,Calculus
+S076,Math,Probability,1,1.2,49,Practice,18,75,69,High,1.7,Algebra
+S038,Math,Geometry,1,2.0,63,Notes,4,80,63,High,1.6,Probability
+S099,CS,Algorithms,1,1.2,74,Notes,48,42,48,Medium,2.4,Operating Systems
+S081,Math,Algebra,2,2.9,96,Reading,50,55,47,High,3.3,Calculus
+S002,Math,Statistics,1,1.4,62,Reading,56,54,58,High,2.1,Probability
+S017,Math,Calculus,3,4.9,41,Video Lecture,2,43,50,Medium,4.7,Probability
+S073,CS,AI,3,5.8,80,Video Lecture,19,84,100,Low,3.9,Algorithms
+S057,Physics,Mechanics,5,7.8,94,Reading,50,73,93,Medium,6.5,Optics
+S001,Physics,Thermodynamics,4,5.5,84,Reading,54,80,85,Medium,5.2,Electromagnetism
+S070,Physics,Electromagnetism,3,6.5,89,Video Lecture,18,70,72,Medium,4.2,Mechanics
+S080,Math,Probability,2,2.6,74,Reading,54,80,75,Medium,2.8,Calculus
+S008,Math,Algebra,2,1.9,100,Video Lecture,58,85,84,Medium,2.7,Probability
+S076,CS,Databases,5,8.0,43,Notes,37,84,96,High,6.3,AI
+S090,Economics,Macroeconomics,3,2.3,49,Mock Test,53,43,34,High,4.7,Econometrics
+S040,Math,Probability,3,7.6,45,Reading,11,59,69,Medium,4.4,Geometry
+S024,Physics,Waves,2,3.1,98,Video Lecture,51,70,74,High,3.0,Thermodynamics
+S095,Math,Algebra,5,7.5,89,Mock Test,44,59,63,Low,6.8,Geometry
+S069,Physics,Thermodynamics,1,1.1,83,Practice,27,48,48,High,2.2,Mechanics
+S082,CS,Databases,2,3.8,59,Practice,16,70,62,Medium,3.0,Data Structures
+S090,Math,Statistics,5,6.1,96,Mock Test,7,65,74,High,6.7,Probability
+S039,Math,Geometry,2,2.7,94,Mock Test,38,75,71,High,2.9,Statistics
+S038,Math,Calculus,2,2.5,83,Notes,40,51,75,Medium,3.4,Geometry
+S027,Physics,Electromagnetism,5,8.0,51,Notes,18,48,56,Low,7.0,Thermodynamics
+S015,Physics,Mechanics,1,3.5,44,Mock Test,5,73,81,Low,1.7,Electromagnetism
+S044,Economics,Finance,2,4.9,74,Mock Test,31,84,94,Medium,2.7,Microeconomics
+S089,Math,Algebra,2,4.6,40,Reading,17,49,42,High,3.4,Calculus
+S070,Economics,Finance,1,3.0,95,Reading,32,82,94,Medium,1.6,Macroeconomics
+S054,Physics,Mechanics,1,0.6,75,Mock Test,12,85,82,Low,1.5,Thermodynamics
+S060,Math,Statistics,1,0.5,73,Reading,31,53,60,High,2.1,Algebra
+S098,Physics,Electromagnetism,1,0.5,91,Video Lecture,36,55,54,Low,2.1,Optics
+S082,Physics,Optics,1,2.3,44,Video Lecture,27,54,45,High,2.1,Waves
+S053,Economics,Microeconomics,5,8.0,51,Video Lecture,4,42,45,Medium,7.2,Econometrics
+S020,Physics,Mechanics,1,2.1,72,Reading,6,81,97,Medium,1.6,Waves
+S025,Economics,Microeconomics,5,8.0,55,Mock Test,42,83,67,Medium,6.3,Finance
+S045,Physics,Electromagnetism,4,5.2,84,Practice,44,42,56,Low,6.0,Waves
+S034,Math,Geometry,3,4.8,82,Notes,54,42,36,Low,4.8,Calculus
+S034,Physics,Waves,4,5.1,72,Notes,51,70,67,High,5.4,Thermodynamics
+S090,CS,AI,4,7.1,76,Notes,38,45,60,Low,5.9,Databases
+S069,Physics,Waves,3,5.1,71,Practice,7,48,53,Medium,4.6,Optics
+S024,Economics,Development,2,1.9,92,Practice,58,65,78,Medium,3.1,Macroeconomics
+S050,CS,Data Structures,1,2.0,84,Reading,45,74,85,Low,1.7,Databases
+S100,CS,Databases,3,5.5,93,Reading,35,67,63,Low,4.3,Algorithms
+S077,Math,Probability,3,6.1,55,Practice,8,75,77,Medium,4.1,Geometry
+S062,Physics,Electromagnetism,2,4.1,53,Mock Test,45,81,100,Medium,2.8,Mechanics
+S049,Math,Statistics,2,4.3,79,Practice,13,43,52,Medium,3.5,Geometry
+S017,Economics,Microeconomics,3,3.8,98,Video Lecture,3,55,50,Medium,4.5,Macroeconomics
+S095,Economics,Econometrics,2,3.1,77,Practice,50,91,100,Medium,2.6,Finance
+S019,Economics,Development,3,4.4,68,Mock Test,50,85,88,Low,3.9,Macroeconomics
+S050,CS,Databases,2,3.0,99,Reading,17,73,65,Medium,2.9,Data Structures
+S082,Economics,Microeconomics,5,6.6,72,Practice,4,54,56,Low,6.9,Econometrics
+S050,CS,Data Structures,1,1.9,60,Notes,5,95,89,High,1.3,Operating Systems
+S082,CS,Algorithms,1,0.6,64,Mock Test,33,43,44,Low,2.3,Operating Systems
+S088,Physics,Mechanics,2,3.4,71,Video Lecture,3,95,100,Medium,2.5,Thermodynamics
+S087,CS,Databases,1,1.9,52,Reading,41,79,62,Medium,1.6,Data Structures
+S021,Physics,Mechanics,3,5.5,91,Practice,31,70,75,Low,4.2,Electromagnetism
+S032,CS,Databases,4,5.9,47,Mock Test,19,66,88,Medium,5.5,Algorithms
+S070,Economics,Microeconomics,1,0.8,74,Practice,47,53,52,Low,2.1,Development
+S085,CS,Algorithms,1,0.5,59,Notes,45,88,83,Medium,1.4,AI
+S040,Economics,Econometrics,2,1.8,89,Mock Test,52,62,51,Medium,3.2,Finance
+S008,Math,Probability,4,6.7,84,Notes,49,92,88,Low,5.0,Geometry
+S071,Math,Algebra,3,3.5,85,Mock Test,51,68,83,Low,4.2,Calculus
+S009,Math,Algebra,1,1.8,76,Video Lecture,25,82,83,High,1.6,Calculus
+S071,CS,Databases,2,2.9,95,Notes,55,63,70,Medium,3.1,Data Structures
+S068,Economics,Microeconomics,4,5.1,76,Practice,34,92,100,High,5.0,Econometrics
+S096,Economics,Econometrics,4,4.9,92,Notes,8,43,48,Medium,5.9,Macroeconomics
+S027,CS,Data Structures,3,5.4,51,Notes,59,48,47,High,4.6,AI
+S020,CS,Databases,4,8.0,86,Notes,28,46,38,Low,5.9,AI
+S003,CS,AI,1,0.6,96,Mock Test,4,95,79,Low,1.3,Algorithms
+S008,Math,Probability,4,6.7,78,Practice,13,53,79,High,5.7,Statistics
+S034,Economics,Macroeconomics,1,3.4,68,Reading,46,65,70,Low,1.9,Econometrics
+S083,Physics,Electromagnetism,3,4.7,67,Mock Test,36,42,57,Medium,4.8,Optics
+S028,Math,Probability,5,7.7,65,Notes,55,51,62,High,7.0,Algebra
+S071,Economics,Econometrics,3,3.9,52,Video Lecture,9,68,61,High,4.2,Microeconomics
+S065,Physics,Waves,5,6.1,45,Video Lecture,43,55,52,Low,6.9,Electromagnetism
+S020,Economics,Econometrics,3,3.5,71,Reading,49,84,84,High,3.9,Microeconomics
+S098,CS,AI,4,5.2,91,Notes,38,72,73,Medium,5.4,Databases
+S088,Math,Algebra,1,2.4,50,Video Lecture,46,46,59,Medium,2.3,Calculus
+S058,CS,Databases,4,4.8,68,Reading,42,58,60,High,5.6,Algorithms
+S018,Math,Geometry,5,7.7,49,Reading,43,86,90,Low,6.3,Statistics
+S100,Economics,Macroeconomics,5,8.0,73,Reading,60,94,100,Medium,6.1,Microeconomics
+S068,Economics,Finance,4,5.7,74,Video Lecture,5,76,83,High,5.3,Econometrics
+S033,Math,Statistics,3,2.8,66,Practice,20,95,98,Low,3.7,Calculus
+S059,CS,AI,3,5.8,95,Notes,30,40,44,Low,4.8,Operating Systems
+S092,Math,Calculus,4,6.6,47,Video Lecture,34,73,75,Low,5.3,Statistics
+S079,Physics,Optics,5,6.4,49,Practice,5,68,67,Medium,6.6,Waves
+S095,CS,Data Structures,3,5.1,82,Mock Test,20,50,59,Medium,4.6,Operating Systems
+S027,CS,Data Structures,3,3.7,90,Practice,17,55,39,High,4.5,Databases
+S053,Math,Statistics,2,3.6,74,Mock Test,2,70,80,Low,3.0,Calculus
+S040,CS,Databases,5,6.8,74,Mock Test,9,55,68,High,6.9,Algorithms
+S059,Physics,Electromagnetism,4,4.8,71,Practice,57,90,97,High,5.0,Optics
+S044,CS,Databases,2,1.4,52,Video Lecture,53,88,83,High,2.6,Operating Systems
+S027,Physics,Mechanics,5,8.0,59,Practice,35,94,100,Low,6.1,Thermodynamics
+S008,Math,Algebra,1,2.3,97,Mock Test,30,45,51,Medium,2.3,Calculus
+S093,Economics,Development,4,3.9,93,Mock Test,57,68,67,Low,5.4,Finance
+S093,CS,Algorithms,1,2.1,66,Video Lecture,2,92,100,High,1.4,Data Structures
+S016,Economics,Microeconomics,4,4.2,47,Reading,31,45,46,Medium,5.9,Macroeconomics
+S096,Math,Calculus,3,3.9,79,Notes,12,91,100,Medium,3.8,Algebra
+S025,Economics,Econometrics,5,7.2,41,Mock Test,41,59,71,Medium,6.8,Development
+S062,Economics,Finance,2,1.7,93,Mock Test,35,48,43,Medium,3.4,Macroeconomics
+S095,Economics,Finance,1,2.0,90,Practice,17,76,82,Low,1.7,Macroeconomics
+S016,Physics,Electromagnetism,5,7.8,98,Practice,54,40,60,High,7.2,Waves
+S098,Physics,Optics,1,0.5,88,Practice,2,60,82,Low,2.0,Waves
+S035,Math,Probability,4,6.8,62,Video Lecture,40,52,55,Medium,5.8,Calculus
+S089,Math,Geometry,4,7.5,74,Reading,24,57,78,High,5.7,Probability
+S100,Math,Geometry,1,0.5,98,Notes,49,72,65,High,1.8,Probability
+S088,CS,Operating Systems,2,3.9,81,Video Lecture,57,87,100,Low,2.7,Databases
+S001,Math,Geometry,2,3.6,42,Notes,12,69,57,Medium,3.0,Statistics
+S052,CS,Algorithms,5,6.9,41,Reading,53,52,47,High,7.0,AI
+S060,CS,AI,4,4.1,99,Notes,16,89,90,Medium,5.0,Algorithms
+S059,Economics,Finance,3,4.1,73,Video Lecture,40,91,83,Low,3.8,Econometrics
+S034,Math,Calculus,5,8.0,80,Practice,54,76,84,Low,6.5,Geometry
+S097,CS,Algorithms,1,2.0,74,Mock Test,19,64,71,High,1.9,Databases
+S007,Physics,Electromagnetism,5,7.8,56,Video Lecture,46,95,100,Low,6.1,Waves
+S032,CS,Data Structures,2,2.7,86,Reading,28,94,89,Low,2.5,Databases
+S028,CS,Data Structures,3,4.3,55,Notes,59,41,46,Medium,4.8,Databases
+S025,Physics,Electromagnetism,4,6.2,56,Reading,43,59,48,High,5.6,Optics
+S072,Physics,Mechanics,5,8.0,80,Mock Test,23,59,84,Medium,6.8,Thermodynamics
+S053,Economics,Development,1,2.7,66,Notes,56,47,47,High,2.3,Econometrics
+S080,Physics,Optics,5,7.4,40,Video Lecture,12,40,40,High,7.2,Electromagnetism
+S098,CS,Data Structures,1,0.5,58,Notes,44,46,39,Medium,2.3,Algorithms
+S031,Math,Calculus,3,6.1,70,Mock Test,37,41,46,Low,4.8,Probability
+S009,Economics,Econometrics,3,4.5,68,Notes,50,50,45,Medium,4.6,Finance
+S090,CS,Databases,2,5.3,91,Practice,23,47,46,Low,3.5,Data Structures
+S036,Physics,Optics,4,5.6,59,Reading,47,71,69,Medium,5.4,Waves
+S039,Physics,Waves,3,5.0,77,Video Lecture,57,41,53,Medium,4.8,Electromagnetism
+S048,CS,Operating Systems,1,1.3,55,Video Lecture,37,83,98,Low,1.5,Algorithms
+S015,CS,Databases,2,3.4,88,Notes,53,45,56,Medium,3.5,AI
+S023,CS,AI,3,5.4,69,Mock Test,60,79,90,High,4.0,Operating Systems
+S069,CS,Databases,5,6.8,95,Practice,30,69,75,Low,6.6,Operating Systems
+S042,Economics,Development,4,5.5,58,Video Lecture,21,66,62,Low,5.5,Microeconomics
+S079,CS,Algorithms,2,2.7,56,Notes,58,73,75,Medium,2.9,AI
+S035,Economics,Finance,2,3.8,74,Video Lecture,7,88,100,Medium,2.6,Development
+S068,Physics,Thermodynamics,3,5.4,94,Notes,28,64,78,High,4.3,Waves
+S034,Physics,Thermodynamics,1,1.4,88,Mock Test,1,42,29,Medium,2.4,Mechanics
+S057,Physics,Waves,2,3.1,75,Practice,4,60,65,Medium,3.2,Electromagnetism
+S067,CS,Operating Systems,5,6.9,89,Video Lecture,19,50,50,Medium,7.0,Algorithms
+S039,CS,AI,4,5.3,51,Notes,7,70,65,Low,5.4,Data Structures
+S079,CS,Algorithms,4,4.6,52,Mock Test,2,90,76,High,5.0,Operating Systems
+S092,Economics,Macroeconomics,3,4.6,44,Reading,2,54,66,High,4.5,Finance
+S098,Physics,Mechanics,1,1.2,78,Practice,10,61,57,High,2.0,Thermodynamics
+S099,Physics,Electromagnetism,2,2.6,77,Video Lecture,41,41,56,Low,3.6,Optics
+S013,Economics,Econometrics,5,8.0,57,Reading,60,85,83,High,6.3,Macroeconomics
+S027,Physics,Electromagnetism,1,2.4,47,Notes,56,93,99,High,1.3,Waves
+S014,Math,Probability,4,6.2,97,Practice,19,63,56,Low,5.5,Geometry
+S090,Physics,Waves,4,5.3,53,Video Lecture,48,83,71,Medium,5.1,Thermodynamics
+S050,Physics,Mechanics,2,2.9,95,Reading,22,53,60,High,3.3,Thermodynamics
+S076,CS,Data Structures,5,8.0,84,Practice,20,71,100,Low,6.6,AI
+S059,Economics,Econometrics,3,4.2,95,Reading,39,64,62,Low,4.3,Microeconomics
+S039,Math,Algebra,4,6.6,41,Video Lecture,55,54,54,High,5.7,Probability
+S042,CS,AI,2,2.2,80,Mock Test,57,59,39,Medium,3.2,Data Structures
+S029,Physics,Optics,4,5.9,50,Notes,42,85,92,High,5.1,Waves
+S059,CS,Algorithms,2,3.2,59,Practice,52,48,43,High,3.4,AI
+S066,Physics,Electromagnetism,1,1.9,88,Mock Test,12,86,75,High,1.5,Thermodynamics
+S077,Physics,Electromagnetism,1,0.5,88,Practice,58,80,100,Medium,1.6,Optics
+S026,Math,Algebra,1,2.3,43,Video Lecture,57,75,94,High,1.7,Calculus
+S098,Economics,Microeconomics,5,8.0,72,Video Lecture,22,46,48,Medium,7.1,Finance
+S068,CS,Databases,4,7.1,80,Notes,1,48,59,Low,5.8,Operating Systems
+S070,Economics,Econometrics,1,2.4,98,Notes,31,53,49,Low,2.1,Microeconomics
+S067,Physics,Waves,1,1.4,85,Mock Test,32,70,82,Medium,1.8,Electromagnetism
+S075,Math,Statistics,2,3.2,43,Video Lecture,57,72,71,High,3.0,Calculus
+S055,Math,Statistics,5,7.3,43,Video Lecture,41,82,86,Low,6.4,Geometry
+S048,Physics,Mechanics,2,3.7,71,Notes,22,89,90,Medium,2.6,Thermodynamics
+S099,Physics,Electromagnetism,3,3.6,54,Reading,48,85,85,High,3.9,Mechanics
+S075,Math,Calculus,2,2.3,49,Practice,46,82,83,Medium,2.8,Geometry
+S047,Economics,Development,4,6.9,100,Reading,45,48,53,Low,5.8,Finance
+S055,CS,Algorithms,2,3.6,41,Video Lecture,24,55,51,Low,3.3,Databases
+S037,CS,Operating Systems,3,5.6,70,Notes,10,64,66,High,4.3,Data Structures
+S018,Economics,Finance,4,5.0,80,Practice,19,54,47,Medium,5.7,Macroeconomics
+S043,Physics,Mechanics,3,5.4,95,Practice,32,43,40,High,4.7,Optics
+S056,Economics,Macroeconomics,2,2.5,46,Practice,45,82,85,Low,2.8,Microeconomics
+S037,Math,Algebra,5,7.5,70,Notes,56,57,51,High,6.9,Geometry
+S048,Economics,Development,5,5.9,41,Practice,59,66,63,Low,6.7,Microeconomics
+S078,CS,AI,1,1.9,96,Mock Test,20,95,100,High,1.3,Operating Systems
+S047,Math,Geometry,2,1.2,52,Notes,43,63,51,Low,3.1,Statistics
+S036,Economics,Microeconomics,2,2.0,89,Reading,18,87,69,High,2.7,Finance
+S066,CS,Data Structures,4,6.8,61,Reading,17,72,72,Low,5.4,Algorithms
+S070,Economics,Microeconomics,3,5.5,52,Mock Test,55,77,82,Medium,4.1,Econometrics
+S017,Economics,Microeconomics,5,8.0,58,Mock Test,21,81,95,Low,6.4,Macroeconomics
+S019,CS,Algorithms,4,5.9,41,Notes,17,82,91,Medium,5.2,Data Structures
+S008,Math,Geometry,1,1.7,79,Video Lecture,18,53,58,High,2.1,Algebra
+S028,Economics,Development,1,0.5,95,Video Lecture,35,94,76,High,1.3,Finance
+S007,Math,Geometry,2,4.1,88,Practice,51,73,66,Medium,2.9,Probability
+S050,CS,Algorithms,3,5.1,88,Video Lecture,38,94,95,High,3.7,AI
+S096,Physics,Electromagnetism,4,4.2,82,Mock Test,4,47,51,Medium,5.9,Optics
+S002,Math,Statistics,2,2.4,77,Practice,47,77,86,Medium,2.9,Geometry
+S053,CS,Data Structures,1,1.6,72,Notes,10,66,63,Medium,1.9,Databases
+S085,Math,Statistics,4,5.4,55,Mock Test,44,67,90,Medium,5.5,Algebra
+S016,Math,Statistics,4,5.9,41,Video Lecture,33,66,76,Low,5.5,Probability
+S052,Physics,Optics,3,4.8,88,Mock Test,1,73,92,Medium,4.1,Electromagnetism
+S100,Math,Probability,1,0.5,97,Reading,37,55,68,Medium,2.1,Geometry
+S034,Physics,Waves,4,6.1,88,Practice,51,82,99,High,5.2,Thermodynamics
+S034,Physics,Optics,4,5.2,55,Video Lecture,14,63,76,Low,5.5,Waves
+S015,CS,AI,3,4.9,99,Practice,32,84,80,Medium,3.9,Algorithms
+S027,Economics,Development,1,0.5,44,Video Lecture,44,81,66,Medium,1.6,Econometrics
+S005,Economics,Finance,2,2.9,81,Mock Test,21,74,69,Low,2.9,Development
+S018,CS,Data Structures,1,0.7,77,Video Lecture,47,73,76,Low,1.7,Operating Systems
+S036,CS,Operating Systems,2,1.4,68,Practice,23,80,100,Low,2.8,AI
+S068,Math,Geometry,2,2.4,57,Reading,25,50,70,Medium,3.4,Probability
+S003,Math,Statistics,5,7.5,73,Video Lecture,57,60,59,Medium,6.8,Probability
+S010,Physics,Mechanics,3,5.7,46,Mock Test,31,53,48,High,4.5,Optics
+S003,CS,Operating Systems,3,5.5,94,Practice,38,49,65,High,4.6,Databases
+S097,Math,Algebra,3,3.8,52,Video Lecture,29,83,100,Medium,3.9,Geometry
+S077,Math,Geometry,2,1.5,100,Practice,19,47,51,High,3.5,Algebra
+S077,Economics,Microeconomics,3,4.9,88,Practice,13,67,74,Low,4.3,Macroeconomics
+S089,Math,Calculus,1,0.5,43,Notes,2,59,39,Medium,2.0,Algebra
+S044,Math,Geometry,2,0.8,58,Practice,5,54,53,High,3.3,Algebra
+S013,CS,Databases,1,1.0,63,Reading,58,51,49,Low,2.2,Operating Systems
+S055,Economics,Macroeconomics,1,2.4,98,Video Lecture,43,71,65,High,1.8,Development
+S043,CS,AI,3,4.2,56,Video Lecture,26,44,49,Low,4.7,Databases
+S039,Economics,Econometrics,4,8.0,78,Mock Test,53,74,91,Medium,5.3,Macroeconomics
+S035,CS,Data Structures,1,1.7,91,Notes,35,83,91,High,1.5,AI
+S077,Math,Algebra,2,3.9,71,Video Lecture,3,91,93,High,2.6,Probability
+S030,Physics,Mechanics,4,7.3,56,Mock Test,23,83,68,High,5.1,Waves
+S060,Economics,Econometrics,1,0.7,97,Reading,33,70,60,Low,1.8,Finance
+S007,Math,Geometry,5,8.0,44,Notes,22,75,64,Low,6.5,Calculus
+S078,Economics,Macroeconomics,2,2.3,44,Reading,15,63,68,Medium,3.1,Development
+S031,CS,Operating Systems,2,2.8,46,Mock Test,40,45,37,Medium,3.5,Algorithms
+S056,Economics,Econometrics,3,5.1,50,Practice,11,71,75,Low,4.2,Development
+S076,Economics,Microeconomics,4,5.3,95,Notes,49,42,45,Low,6.0,Finance
+S083,Math,Probability,1,0.8,88,Mock Test,30,72,58,Medium,1.8,Calculus
+S099,CS,Databases,2,1.4,98,Practice,45,92,100,Medium,2.6,Data Structures
+S045,Physics,Electromagnetism,4,6.3,77,Mock Test,48,48,44,Low,5.8,Mechanics
+S009,Math,Geometry,5,7.2,95,Reading,20,44,51,Medium,7.1,Probability
+S084,CS,Databases,4,7.0,86,Mock Test,42,62,54,High,5.6,Algorithms
+S056,Economics,Microeconomics,2,3.9,57,Reading,56,52,55,Low,3.4,Development
+S015,Math,Statistics,2,3.4,51,Video Lecture,5,57,68,Low,3.3,Geometry
+S030,Physics,Optics,4,5.9,49,Practice,22,65,55,Low,5.5,Electromagnetism
+S016,Economics,Macroeconomics,4,6.0,60,Video Lecture,46,77,78,High,5.3,Microeconomics
+S090,Math,Calculus,4,5.9,45,Notes,1,89,90,Medium,5.0,Statistics
+S042,Math,Geometry,1,1.5,98,Video Lecture,45,62,70,Medium,2.0,Statistics
+S047,Math,Probability,2,3.1,47,Mock Test,24,40,53,Low,3.6,Geometry
+S055,Economics,Macroeconomics,5,8.0,40,Practice,38,53,52,Low,6.9,Finance
+S036,Math,Statistics,3,4.9,97,Practice,41,78,97,Low,4.0,Probability
+S057,Physics,Mechanics,2,4.2,98,Reading,41,65,58,Medium,3.1,Optics
+S084,Economics,Macroeconomics,2,1.8,56,Video Lecture,52,54,48,Medium,3.3,Finance
+S095,Economics,Development,3,5.0,82,Video Lecture,10,80,75,Medium,4.0,Finance
+S052,Physics,Thermodynamics,1,1.7,77,Video Lecture,6,80,84,Low,1.6,Mechanics
+S089,Economics,Macroeconomics,5,8.0,91,Mock Test,30,57,57,Low,6.9,Econometrics
+S001,CS,Algorithms,2,2.8,98,Mock Test,22,62,43,Low,3.2,Operating Systems
+S076,Math,Probability,1,0.9,78,Mock Test,57,81,86,Medium,1.6,Geometry
+S019,Math,Statistics,5,7.5,52,Mock Test,9,76,80,Medium,6.5,Probability
+S055,Math,Statistics,5,8.0,83,Reading,6,81,89,Medium,6.4,Algebra
+S039,Economics,Macroeconomics,3,6.5,41,Mock Test,43,94,99,Medium,3.7,Development
+S043,Physics,Optics,5,7.6,42,Video Lecture,14,63,82,High,6.7,Thermodynamics
+S013,Physics,Waves,1,1.2,59,Mock Test,11,67,83,Medium,1.9,Thermodynamics
+S082,Physics,Waves,1,1.1,56,Notes,58,87,81,High,1.5,Mechanics
+S055,Physics,Waves,4,6.0,95,Video Lecture,49,51,52,High,5.8,Mechanics
+S100,Math,Calculus,4,6.0,75,Video Lecture,37,49,57,High,5.8,Geometry
+S037,Math,Geometry,5,7.5,77,Practice,16,57,65,High,6.9,Algebra
+S050,Economics,Development,3,2.9,53,Mock Test,43,50,52,Medium,4.6,Finance
+S006,Economics,Microeconomics,1,2.2,97,Video Lecture,34,85,87,High,1.5,Development
+S088,CS,Databases,4,7.0,44,Notes,55,81,98,Medium,5.2,Data Structures
+S075,Economics,Microeconomics,3,2.6,89,Video Lecture,47,79,70,Low,4.0,Macroeconomics
+S046,CS,Data Structures,3,5.0,46,Mock Test,55,50,38,High,4.6,Algorithms
+S068,Physics,Optics,5,7.5,68,Practice,32,94,93,Medium,6.1,Thermodynamics
+S084,Physics,Thermodynamics,2,3.4,88,Mock Test,8,72,83,High,3.0,Mechanics
+S099,Physics,Waves,3,4.7,43,Practice,38,91,100,Low,3.8,Optics
+S070,Physics,Electromagnetism,4,7.2,80,Notes,44,54,69,Low,5.7,Mechanics
+S026,CS,Algorithms,5,5.8,69,Notes,28,88,84,Low,6.2,Databases
+S090,Economics,Finance,1,2.0,100,Reading,52,93,100,Low,1.3,Macroeconomics
+S028,Economics,Development,3,5.7,75,Mock Test,18,40,63,Medium,4.8,Finance
+S100,Physics,Optics,2,1.4,62,Notes,23,87,97,Low,2.7,Waves
+S076,Economics,Macroeconomics,2,3.3,77,Video Lecture,35,44,50,Medium,3.5,Microeconomics
+S003,CS,Operating Systems,3,4.5,76,Mock Test,17,95,100,Low,3.7,Data Structures
+S071,Math,Probability,2,4.1,52,Video Lecture,39,56,64,High,3.3,Algebra
+S100,Math,Calculus,2,2.7,82,Video Lecture,22,40,28,High,3.6,Probability
+S022,Math,Algebra,2,2.6,74,Reading,55,50,39,Medium,3.4,Calculus
+S055,Economics,Macroeconomics,4,5.4,45,Notes,42,40,41,Low,6.0,Econometrics
+S009,Math,Statistics,4,5.8,48,Reading,56,44,43,Medium,5.9,Calculus
+S084,Physics,Mechanics,4,5.9,67,Notes,44,77,92,High,5.3,Electromagnetism
+S049,Math,Algebra,5,8.0,40,Notes,16,80,98,Medium,6.4,Probability
+S073,Physics,Waves,2,4.3,57,Practice,13,71,82,Medium,3.0,Mechanics
+S087,Economics,Finance,4,5.5,91,Mock Test,40,50,41,Medium,5.8,Microeconomics
+S063,Physics,Thermodynamics,5,7.1,90,Mock Test,55,90,100,Medium,6.2,Waves
+S005,Economics,Econometrics,5,6.3,72,Video Lecture,12,88,92,High,6.2,Development
+S015,Economics,Macroeconomics,5,8.0,53,Video Lecture,53,62,62,Low,6.8,Development
+S008,Physics,Waves,1,2.0,95,Video Lecture,56,81,78,Medium,1.6,Electromagnetism
+S021,CS,Algorithms,4,6.3,72,Video Lecture,49,89,88,Medium,5.0,Data Structures
+S032,Physics,Mechanics,4,7.6,94,Notes,51,88,94,High,5.0,Electromagnetism
+S017,Economics,Finance,3,3.2,73,Notes,15,90,100,High,3.8,Econometrics
+S013,CS,Data Structures,4,6.5,50,Notes,6,60,72,High,5.6,Operating Systems
+S096,CS,AI,2,1.1,100,Practice,31,58,43,Medium,3.2,Data Structures
+S011,Physics,Thermodynamics,3,5.2,65,Mock Test,56,95,96,Medium,3.7,Waves
+S075,Math,Calculus,3,4.6,40,Video Lecture,13,44,59,Medium,4.7,Probability
+S056,Economics,Microeconomics,3,4.5,75,Mock Test,29,86,100,High,3.9,Macroeconomics
+S074,Economics,Macroeconomics,2,1.7,74,Reading,52,40,40,Medium,3.6,Finance
+S035,Math,Statistics,2,2.7,67,Mock Test,42,89,100,High,2.6,Probability
+S060,Physics,Thermodynamics,5,7.7,53,Notes,33,73,91,High,6.5,Mechanics
+S064,Economics,Microeconomics,2,1.8,60,Reading,30,46,53,Medium,3.5,Finance
+S089,CS,AI,1,2.2,81,Video Lecture,54,74,68,Low,1.7,Data Structures
+S081,CS,AI,3,5.3,63,Practice,60,64,65,High,4.3,Databases
+S077,Economics,Microeconomics,2,3.2,65,Reading,3,53,55,Medium,3.3,Macroeconomics
+S070,CS,Databases,1,2.1,69,Mock Test,29,62,64,High,2.0,Algorithms
+S075,Math,Calculus,4,6.1,83,Notes,31,94,100,High,4.9,Algebra
+S013,Physics,Mechanics,4,7.5,92,Video Lecture,41,63,62,Low,5.5,Thermodynamics
+S011,Math,Statistics,5,6.1,80,Reading,52,84,85,Medium,6.3,Algebra
+S006,Physics,Thermodynamics,4,7.0,81,Video Lecture,56,66,76,Low,5.5,Optics
+S036,Math,Probability,1,2.3,41,Reading,51,93,93,High,1.3,Algebra
+S091,Physics,Electromagnetism,5,8.0,47,Practice,5,70,67,Low,6.6,Waves
+S086,CS,Databases,5,7.4,44,Video Lecture,23,91,100,High,6.2,Data Structures
+S047,Math,Algebra,2,3.6,76,Practice,44,50,61,Low,3.4,Geometry
+S004,Math,Statistics,2,3.6,63,Notes,52,65,75,High,3.1,Geometry
+S062,Economics,Econometrics,5,7.1,47,Practice,23,84,90,Low,6.3,Development
+S083,Physics,Optics,5,8.0,85,Mock Test,60,80,100,High,6.4,Electromagnetism
+S077,CS,AI,5,8.0,95,Notes,28,75,85,Medium,6.5,Operating Systems
+S011,Economics,Macroeconomics,5,6.6,47,Notes,20,53,62,High,6.9,Econometrics
+S051,CS,Operating Systems,5,7.6,52,Reading,6,40,39,Low,7.2,Databases
+S095,CS,Operating Systems,2,3.4,57,Video Lecture,22,63,62,High,3.1,Algorithms
+S004,CS,Operating Systems,2,3.8,40,Practice,18,47,46,Medium,3.5,Algorithms
+S021,Math,Probability,2,4.5,52,Notes,14,44,33,High,3.5,Calculus
+S055,CS,Algorithms,5,8.0,71,Video Lecture,21,64,76,Medium,6.7,Data Structures
+S068,Math,Statistics,3,3.5,82,Notes,31,79,78,Medium,4.0,Algebra
+S085,Math,Probability,1,2.4,84,Notes,26,40,25,Low,2.4,Statistics
+S060,Math,Calculus,1,2.6,100,Practice,40,74,77,Low,1.7,Algebra
+S014,Physics,Thermodynamics,2,4.1,60,Mock Test,21,54,71,High,3.3,Electromagnetism
+S059,Math,Statistics,1,2.5,42,Mock Test,16,46,62,Low,2.3,Probability
+S023,Physics,Thermodynamics,2,3.4,80,Video Lecture,42,73,71,High,2.9,Electromagnetism
+S026,Math,Calculus,3,5.4,52,Reading,8,55,76,Medium,4.5,Statistics
+S021,CS,AI,3,3.1,69,Notes,53,52,55,High,4.6,Algorithms
+S007,Economics,Econometrics,1,2.2,71,Practice,14,52,44,Low,2.2,Development
+S078,Math,Algebra,4,5.7,58,Notes,60,86,92,Medium,5.1,Geometry
+S003,Physics,Mechanics,2,1.6,78,Notes,36,94,87,Low,2.5,Optics
+S030,Math,Probability,2,2.9,46,Practice,8,68,55,Medium,3.0,Calculus
+S097,Economics,Econometrics,4,7.1,84,Reading,35,52,35,Medium,5.8,Microeconomics
+S094,Economics,Development,1,1.3,44,Practice,48,52,61,Low,2.2,Microeconomics
+S033,Physics,Optics,3,4.3,46,Reading,19,77,74,Medium,4.1,Thermodynamics
+S029,CS,Databases,4,6.2,96,Notes,21,71,67,High,5.4,Data Structures
+S030,Physics,Waves,4,6.4,47,Notes,12,90,89,Low,5.0,Mechanics
+S091,Physics,Thermodynamics,3,5.4,43,Mock Test,6,70,79,Low,4.2,Electromagnetism
+S024,Physics,Mechanics,1,1.2,95,Video Lecture,29,72,55,Low,1.8,Thermodynamics
+S073,Physics,Optics,3,3.4,73,Notes,21,66,67,High,4.3,Mechanics
+S036,Physics,Electromagnetism,5,6.7,47,Mock Test,50,85,100,Low,6.3,Optics
+S085,CS,Data Structures,4,7.5,85,Mock Test,21,51,57,High,5.8,AI
+S037,Economics,Development,5,8.0,48,Notes,22,46,51,High,7.1,Finance
+S053,CS,Databases,4,5.3,43,Reading,31,42,54,High,6.0,Data Structures
+S060,Physics,Mechanics,2,0.5,93,Mock Test,36,43,37,Medium,3.5,Thermodynamics
+S028,Physics,Thermodynamics,3,4.3,78,Reading,57,93,87,High,3.7,Electromagnetism
+S043,CS,Algorithms,3,5.8,62,Reading,59,72,85,Medium,4.2,AI
+S074,Math,Calculus,4,6.7,76,Video Lecture,33,62,57,Low,5.6,Statistics
+S036,Physics,Thermodynamics,5,7.5,71,Video Lecture,44,42,59,Low,7.2,Electromagnetism
+S002,Physics,Optics,3,4.7,54,Reading,24,88,94,Medium,3.8,Electromagnetism
+S033,Physics,Waves,5,7.6,75,Practice,56,65,68,Medium,6.7,Thermodynamics
+S049,Economics,Econometrics,1,0.5,84,Video Lecture,35,65,67,High,1.9,Finance
+S035,Physics,Electromagnetism,3,5.2,87,Video Lecture,8,58,57,Low,4.4,Waves
+S055,Math,Geometry,1,1.4,78,Practice,2,52,68,Medium,2.2,Calculus
+S036,Economics,Finance,5,8.0,51,Video Lecture,45,83,87,Medium,6.3,Development
+S020,Economics,Finance,2,1.4,78,Mock Test,51,69,56,Low,3.0,Development
+S093,Economics,Macroeconomics,2,3.7,60,Video Lecture,4,76,75,Low,2.9,Finance
+S068,Math,Calculus,4,6.5,61,Mock Test,19,59,62,High,5.6,Geometry
+S079,Physics,Waves,1,0.9,79,Notes,14,67,45,Medium,1.9,Mechanics
+S040,CS,Operating Systems,3,4.9,80,Video Lecture,1,80,73,Medium,4.0,Databases
+S051,Economics,Microeconomics,3,4.5,75,Video Lecture,29,69,77,High,4.2,Macroeconomics
+S052,Economics,Microeconomics,1,3.7,75,Practice,58,89,100,Medium,1.4,Econometrics
+S063,Economics,Macroeconomics,5,8.0,90,Practice,18,62,73,High,6.8,Development
+S071,Economics,Econometrics,1,0.8,96,Video Lecture,23,43,48,Medium,2.3,Development
+S009,Economics,Econometrics,2,2.8,56,Video Lecture,41,53,59,Low,3.3,Macroeconomics
+S014,Math,Probability,5,7.4,81,Reading,20,41,55,High,7.2,Algebra
+S019,Economics,Microeconomics,3,4.3,47,Mock Test,49,95,89,Low,3.7,Finance
+S010,CS,Algorithms,2,2.7,56,Video Lecture,36,80,82,Medium,2.8,AI
+S088,Economics,Microeconomics,4,5.6,57,Video Lecture,1,62,72,Medium,5.6,Finance
+S024,Physics,Mechanics,3,3.8,81,Mock Test,8,82,73,High,4.0,Electromagnetism
+S069,Economics,Econometrics,1,3.5,58,Practice,11,73,82,High,1.7,Development
+S037,Economics,Econometrics,2,1.8,68,Notes,15,83,66,Low,2.7,Finance
+S024,CS,Databases,3,5.4,42,Video Lecture,34,58,60,Low,4.4,Algorithms
+S090,CS,Operating Systems,1,2.7,88,Reading,43,56,52,Low,2.1,Data Structures
+S010,Physics,Thermodynamics,2,2.1,80,Practice,23,41,39,Medium,3.6,Electromagnetism
+S033,CS,Databases,4,5.7,96,Reading,48,50,51,Medium,5.8,Algorithms
+S054,CS,Databases,2,4.3,54,Video Lecture,43,70,54,High,3.0,AI
+S075,CS,Databases,1,1.8,71,Notes,13,56,65,Medium,2.1,Operating Systems
+S083,Physics,Thermodynamics,1,1.0,78,Video Lecture,4,65,51,Medium,1.9,Mechanics
+S078,Math,Calculus,2,3.1,48,Practice,20,81,82,Medium,2.8,Probability
+S061,CS,AI,1,2.2,67,Reading,5,91,97,Medium,1.4,Operating Systems
+S086,CS,AI,5,8.0,56,Practice,9,75,72,Low,6.5,Operating Systems
+S062,Math,Probability,5,8.0,98,Practice,38,66,50,High,6.7,Calculus
+S008,CS,Databases,4,6.5,67,Mock Test,21,71,80,Low,5.4,Algorithms
+S041,CS,Operating Systems,2,2.3,92,Notes,15,84,62,Low,2.7,AI
+S011,Math,Probability,1,2.0,78,Video Lecture,29,40,56,Low,2.4,Geometry
+S052,Physics,Mechanics,5,7.8,53,Notes,37,90,84,Low,6.2,Electromagnetism
+S090,CS,AI,4,4.5,89,Mock Test,53,92,82,High,5.0,Data Structures
+S033,Economics,Finance,3,3.8,82,Video Lecture,5,89,91,Low,3.8,Econometrics
+S006,CS,Algorithms,3,3.3,57,Notes,3,70,83,Low,4.2,AI
+S015,Physics,Mechanics,4,7.6,79,Mock Test,59,45,37,High,5.9,Waves
+S098,Math,Algebra,5,8.0,69,Notes,48,57,60,Low,6.9,Calculus
+S083,Economics,Development,4,7.1,76,Mock Test,36,66,73,Medium,5.5,Microeconomics
+S047,Economics,Microeconomics,5,7.3,54,Reading,26,49,53,High,7.0,Econometrics
+S047,CS,Operating Systems,4,5.5,98,Mock Test,18,83,91,High,5.1,Databases
+S058,Math,Probability,5,7.8,98,Notes,31,72,90,High,6.6,Calculus
+S052,Economics,Macroeconomics,2,2.9,65,Video Lecture,37,70,68,Medium,3.0,Development
+S085,Math,Calculus,2,4.8,75,Mock Test,22,95,87,High,2.5,Statistics
+S054,CS,Databases,2,3.3,77,Mock Test,18,52,63,Medium,3.4,Operating Systems
+S020,Physics,Waves,3,3.3,83,Mock Test,42,55,53,Medium,4.5,Electromagnetism
+S079,Economics,Econometrics,3,4.6,60,Practice,40,82,77,Medium,4.0,Finance
+S001,Physics,Optics,2,1.6,69,Mock Test,57,44,28,Medium,3.5,Thermodynamics
+S093,Physics,Thermodynamics,3,4.1,55,Practice,1,74,58,Medium,4.1,Mechanics
+S049,Economics,Macroeconomics,1,0.5,62,Mock Test,28,69,79,High,1.8,Econometrics
+S062,CS,Algorithms,1,2.0,91,Practice,18,80,90,Medium,1.6,Data Structures
+S078,CS,Operating Systems,1,0.5,59,Mock Test,45,67,58,High,1.9,Databases
+S042,CS,AI,5,7.1,66,Practice,17,67,65,Low,6.7,Databases
+S057,Economics,Econometrics,1,0.5,81,Mock Test,14,66,77,Low,1.9,Microeconomics
+S009,Physics,Optics,4,6.4,52,Notes,59,88,86,Low,5.0,Waves
+S084,Math,Calculus,1,2.9,89,Reading,21,54,66,Medium,2.1,Statistics
+S072,Math,Geometry,1,0.5,44,Reading,17,59,70,Medium,2.0,Statistics
+S028,Physics,Waves,2,2.3,77,Practice,59,79,72,High,2.8,Optics
+S087,Physics,Electromagnetism,2,2.5,49,Notes,14,90,81,Medium,2.6,Optics
+S078,Physics,Mechanics,1,1.6,58,Mock Test,33,73,69,High,1.7,Thermodynamics
+S036,Economics,Microeconomics,2,2.7,92,Video Lecture,59,40,43,Medium,3.6,Development
+S068,Physics,Optics,3,4.0,69,Notes,44,46,37,Low,4.7,Electromagnetism
+S099,Economics,Macroeconomics,1,3.1,63,Video Lecture,26,57,62,High,2.1,Finance
+S043,Physics,Mechanics,5,6.9,68,Mock Test,38,48,49,High,7.0,Thermodynamics
+S073,Physics,Thermodynamics,3,5.6,58,Mock Test,1,85,83,Medium,3.9,Optics
+S050,Economics,Finance,4,7.8,52,Mock Test,53,65,74,Low,5.5,Microeconomics
+S067,Math,Calculus,3,4.7,68,Practice,49,75,78,Medium,4.1,Statistics
+S055,Math,Geometry,2,2.6,78,Mock Test,24,43,24,High,3.5,Probability
+S029,Physics,Mechanics,5,7.3,85,Mock Test,20,70,89,High,6.6,Optics
+S057,Math,Probability,4,4.4,78,Practice,5,53,50,Medium,5.7,Algebra
+S011,Economics,Microeconomics,4,6.7,45,Reading,43,62,57,Medium,5.6,Finance
+S036,CS,Databases,1,1.3,66,Mock Test,44,49,47,Medium,2.2,Algorithms
+S001,Economics,Microeconomics,5,8.0,55,Video Lecture,6,71,89,High,6.6,Econometrics
+S040,CS,AI,3,4.1,75,Mock Test,49,43,46,Medium,4.7,Databases
+S087,Math,Probability,1,0.7,44,Practice,8,94,100,High,1.3,Geometry
+S019,Economics,Microeconomics,5,7.2,79,Practice,17,47,50,Medium,7.1,Finance
+S027,CS,Algorithms,1,1.1,64,Practice,55,81,88,Low,1.6,Databases
+S057,Math,Probability,3,6.5,71,Practice,32,63,75,Medium,4.3,Geometry
+S048,Math,Geometry,5,7.2,70,Notes,44,53,57,Medium,6.9,Probability
+S083,Economics,Finance,3,4.5,79,Notes,35,69,68,Medium,4.2,Macroeconomics
+S067,CS,Data Structures,2,1.4,46,Practice,32,42,45,Medium,3.6,Algorithms
+S083,Physics,Optics,2,3.8,64,Notes,3,69,83,Medium,3.0,Waves
+S070,Math,Algebra,1,0.8,66,Mock Test,21,44,45,Low,2.3,Probability
+S058,CS,Data Structures,3,4.3,69,Practice,19,47,58,High,4.7,Algorithms
+S049,CS,AI,4,6.0,59,Notes,16,94,87,High,4.9,Data Structures
+S024,CS,Algorithms,5,7.4,80,Video Lecture,18,68,70,Medium,6.6,Data Structures
+S085,Economics,Finance,5,8.0,59,Practice,41,62,65,Medium,6.8,Microeconomics
+S061,Math,Geometry,3,4.0,72,Reading,60,49,42,Low,4.6,Calculus
+S020,Physics,Optics,1,1.3,66,Mock Test,41,40,47,High,2.4,Thermodynamics
+S064,Math,Algebra,2,4.1,63,Practice,27,60,81,Low,3.2,Statistics
+S009,CS,Data Structures,5,7.3,62,Mock Test,34,86,91,High,6.3,Algorithms
+S086,Math,Statistics,5,6.7,49,Video Lecture,8,76,97,Low,6.5,Calculus
+S009,Physics,Waves,5,8.0,76,Notes,22,68,79,High,6.6,Mechanics
+S078,Math,Calculus,4,6.9,78,Mock Test,53,48,52,Medium,5.8,Geometry
+S050,CS,Algorithms,4,5.8,58,Video Lecture,15,64,65,High,5.5,Databases
+S069,Math,Probability,2,3.3,54,Reading,28,94,99,Medium,2.5,Geometry
+S098,CS,Databases,4,6.1,100,Notes,29,75,79,High,5.3,Data Structures
+S057,Physics,Optics,3,4.6,46,Notes,47,75,63,Low,4.1,Mechanics
+S014,Math,Geometry,4,5.0,55,Video Lecture,21,58,66,Medium,5.6,Probability
+S011,Economics,Finance,4,6.5,69,Mock Test,8,82,79,High,5.2,Macroeconomics
+S076,CS,Algorithms,2,3.2,96,Notes,27,72,61,High,3.0,Databases
+S046,Physics,Thermodynamics,3,2.1,68,Reading,22,54,72,Low,4.5,Mechanics
+S087,Math,Geometry,1,2.9,52,Mock Test,49,47,61,Medium,2.3,Algebra
+S041,Math,Geometry,1,1.0,78,Video Lecture,27,48,52,Medium,2.2,Calculus
+S068,Math,Algebra,2,3.2,49,Video Lecture,42,88,85,High,2.6,Geometry
+S074,CS,Operating Systems,3,4.8,75,Reading,48,56,62,Medium,4.5,AI
+S037,Physics,Thermodynamics,4,7.2,68,Practice,33,76,86,Medium,5.3,Electromagnetism
+S038,Economics,Finance,4,6.3,53,Reading,8,74,92,Medium,5.3,Macroeconomics
+S020,CS,Operating Systems,1,1.4,58,Notes,45,68,69,Medium,1.8,Algorithms
+S042,CS,Operating Systems,2,3.1,86,Mock Test,3,92,100,Medium,2.6,Data Structures
+S088,Math,Statistics,1,3.2,91,Video Lecture,14,65,72,Medium,1.9,Algebra
+S061,Physics,Thermodynamics,4,6.3,100,Video Lecture,55,93,99,Low,4.9,Electromagnetism
+S062,Economics,Econometrics,5,8.0,51,Notes,37,47,71,Low,7.1,Macroeconomics
+S037,Economics,Macroeconomics,1,0.6,58,Video Lecture,19,67,69,Low,1.9,Econometrics
+S024,CS,Data Structures,2,1.8,95,Reading,32,59,50,High,3.2,Operating Systems
+S093,Economics,Development,2,5.1,83,Video Lecture,39,81,76,High,2.8,Microeconomics
+S033,CS,Operating Systems,1,2.0,48,Reading,19,45,41,Low,2.3,Data Structures
+S072,CS,Operating Systems,3,4.6,77,Practice,50,73,88,High,4.1,Databases
+S019,Physics,Optics,3,5.1,40,Practice,50,40,31,High,4.8,Thermodynamics
+S100,Economics,Microeconomics,2,3.1,56,Notes,12,40,30,Low,3.6,Econometrics
+S088,CS,Operating Systems,1,1.5,48,Notes,28,90,100,Medium,1.4,Algorithms
+S100,Math,Calculus,3,4.4,95,Mock Test,54,58,55,Low,4.4,Algebra
+S046,CS,Data Structures,1,0.7,85,Video Lecture,43,53,45,Medium,2.1,AI
+S076,Economics,Finance,1,1.6,42,Notes,6,47,56,Low,2.3,Macroeconomics
+S039,CS,Algorithms,4,5.9,93,Practice,36,76,74,High,5.3,Data Structures
+S016,Physics,Optics,2,3.4,43,Mock Test,33,88,100,High,2.6,Waves
+S094,Math,Probability,5,6.3,96,Video Lecture,8,64,57,Medium,6.7,Calculus
+S020,Math,Geometry,2,3.2,79,Reading,44,75,68,High,2.9,Calculus
+S013,CS,Operating Systems,3,5.5,81,Reading,33,89,100,Medium,3.8,Data Structures
+S070,Math,Geometry,4,6.4,85,Notes,56,77,66,Low,5.3,Probability
+S090,Math,Geometry,3,5.2,98,Mock Test,51,92,100,Medium,3.8,Statistics
+S059,CS,Operating Systems,3,5.2,79,Reading,60,45,52,Low,4.7,Data Structures
+S061,Math,Geometry,3,3.9,60,Mock Test,33,56,58,High,4.5,Algebra
+S053,Physics,Thermodynamics,5,8.0,49,Notes,59,74,81,Low,6.5,Mechanics
+S016,Physics,Optics,5,6.9,51,Notes,18,89,88,High,6.2,Waves
+S063,Economics,Development,1,1.5,42,Video Lecture,6,88,86,Medium,1.4,Finance
+S049,Physics,Electromagnetism,1,1.4,92,Mock Test,49,41,18,Low,2.4,Thermodynamics
+S006,Economics,Finance,3,2.8,43,Mock Test,3,64,47,High,4.3,Macroeconomics
+S088,Economics,Macroeconomics,2,3.9,42,Video Lecture,59,49,56,High,3.4,Development
+S086,Physics,Optics,4,4.2,62,Reading,51,92,100,Medium,5.0,Thermodynamics
+S025,Math,Statistics,4,5.4,75,Video Lecture,36,46,51,Low,5.9,Algebra
+S016,Physics,Thermodynamics,2,1.6,68,Notes,34,42,29,Medium,3.6,Mechanics
+S061,Math,Algebra,2,4.7,81,Notes,1,79,97,Medium,2.8,Probability
+S014,Physics,Waves,5,6.2,42,Reading,20,91,85,Medium,6.2,Electromagnetism
+S064,CS,Data Structures,4,6.5,58,Practice,36,62,80,Medium,5.6,Databases
+S086,Economics,Microeconomics,5,6.8,56,Notes,52,62,84,Medium,6.8,Macroeconomics
+S088,Economics,Microeconomics,2,3.7,89,Video Lecture,51,51,38,High,3.4,Macroeconomics
+S063,CS,Databases,2,1.9,63,Mock Test,19,57,48,Low,3.3,Operating Systems
+S017,CS,Algorithms,5,8.0,88,Practice,39,43,48,High,7.1,Databases
+S044,Math,Probability,3,5.9,67,Notes,22,55,56,Medium,4.5,Algebra
+S023,Physics,Mechanics,4,6.3,53,Mock Test,27,45,65,Medium,5.9,Optics
+S048,Physics,Electromagnetism,2,2.3,51,Practice,42,44,55,Medium,3.5,Waves
+S041,Math,Calculus,5,7.5,57,Mock Test,2,65,67,High,6.7,Statistics
+S023,Math,Geometry,4,5.8,94,Notes,12,68,70,Medium,5.4,Probability
+S073,Math,Algebra,3,2.4,82,Reading,24,75,78,Low,4.1,Statistics
+S073,Physics,Waves,5,7.8,54,Practice,45,48,56,Low,7.0,Thermodynamics
+S026,Economics,Finance,5,7.4,74,Reading,23,65,61,Low,6.7,Macroeconomics
+S076,Physics,Electromagnetism,3,4.4,84,Mock Test,22,52,46,High,4.6,Waves
+S041,Economics,Econometrics,1,0.6,53,Notes,41,45,39,High,2.3,Microeconomics
+S088,Math,Calculus,2,3.3,55,Practice,16,60,76,Medium,3.2,Statistics
+S066,CS,Databases,2,3.5,74,Reading,58,83,100,High,2.7,Algorithms
+S026,Economics,Econometrics,2,1.6,87,Notes,16,83,93,High,2.7,Macroeconomics
+S009,CS,Data Structures,2,1.7,93,Notes,21,59,65,Medium,3.2,AI
+S028,Math,Statistics,4,5.3,52,Notes,20,52,48,High,5.8,Geometry
+S085,CS,Operating Systems,1,2.7,65,Practice,26,66,70,High,1.9,AI
+S029,Physics,Electromagnetism,4,6.8,100,Reading,49,73,61,Medium,5.3,Mechanics
+S083,CS,Algorithms,5,8.0,100,Video Lecture,12,55,54,High,6.9,Data Structures
+S050,CS,Databases,1,0.5,69,Mock Test,56,45,38,Medium,2.3,Operating Systems
+S072,Economics,Development,4,6.2,84,Notes,11,92,100,High,5.0,Microeconomics
+S055,Economics,Finance,3,2.5,98,Mock Test,4,54,65,Medium,4.5,Development
+S002,Economics,Econometrics,1,0.5,98,Practice,59,63,78,High,1.9,Development
+S009,Math,Geometry,2,2.9,56,Practice,18,92,93,Medium,2.6,Calculus
+S100,Economics,Macroeconomics,5,5.1,100,Notes,13,42,27,High,7.2,Microeconomics
+S063,Physics,Optics,2,2.8,70,Video Lecture,30,87,77,Medium,2.7,Thermodynamics
+S082,Physics,Waves,3,3.7,78,Practice,58,95,76,Medium,3.7,Optics
+S038,Math,Algebra,3,4.5,71,Video Lecture,10,77,71,Medium,4.1,Calculus
+S041,Physics,Mechanics,4,4.8,52,Video Lecture,2,41,38,Low,6.0,Waves
+S038,Economics,Microeconomics,5,6.5,57,Reading,22,87,82,Medium,6.3,Finance
+S060,Physics,Mechanics,2,1.2,75,Reading,46,49,41,High,3.4,Thermodynamics
+S034,CS,AI,2,3.9,56,Video Lecture,20,87,95,Low,2.7,Data Structures
+S052,CS,Databases,3,5.0,70,Video Lecture,7,57,62,Medium,4.5,AI
+S021,Physics,Optics,3,5.5,71,Practice,51,56,58,Medium,4.5,Mechanics
+S036,Math,Statistics,3,4.6,79,Mock Test,29,61,68,Medium,4.4,Probability
+S074,Physics,Thermodynamics,2,2.9,91,Video Lecture,48,92,95,High,2.6,Optics
+S042,Physics,Thermodynamics,2,1.7,54,Notes,50,65,71,Low,3.1,Optics
+S053,CS,Databases,4,6.0,94,Reading,30,61,77,High,5.6,Operating Systems
+S090,CS,Operating Systems,3,4.3,76,Practice,59,40,52,High,4.8,Data Structures
+S019,Economics,Finance,2,4.7,44,Reading,32,82,91,Low,2.8,Macroeconomics
+S063,CS,AI,2,2.8,41,Practice,47,95,90,High,2.5,Algorithms
+S019,Math,Statistics,4,6.4,96,Video Lecture,13,95,100,Medium,4.9,Calculus
+S013,Physics,Electromagnetism,3,5.5,100,Reading,43,74,65,High,4.1,Mechanics
+S051,Economics,Development,3,6.7,52,Practice,20,69,87,Low,4.2,Econometrics
+S100,Physics,Waves,1,1.6,54,Reading,9,52,63,Medium,2.2,Thermodynamics
+S033,Physics,Optics,5,6.8,94,Reading,9,90,100,Medium,6.2,Mechanics
+S061,Math,Geometry,4,5.2,63,Mock Test,47,79,65,Low,5.2,Statistics
+S053,CS,Operating Systems,4,4.8,51,Mock Test,19,84,84,Low,5.1,AI
+S016,Economics,Finance,3,4.4,58,Reading,24,47,52,Low,4.7,Econometrics
+S019,CS,AI,4,7.0,87,Practice,45,82,100,High,5.2,Databases
+S093,Math,Statistics,3,5.3,80,Video Lecture,17,60,62,High,4.4,Probability
+S013,Economics,Econometrics,1,0.6,52,Mock Test,44,49,59,High,2.2,Development
+S061,CS,AI,2,3.8,72,Practice,16,91,90,Low,2.6,Algorithms
+S091,Physics,Optics,2,1.8,43,Practice,56,67,65,Medium,3.1,Mechanics
+S073,Physics,Waves,3,4.5,97,Notes,22,64,71,High,4.3,Thermodynamics
+S012,Physics,Mechanics,3,4.1,40,Reading,14,49,41,Low,4.6,Electromagnetism
+S081,Math,Geometry,2,3.2,51,Video Lecture,11,74,87,High,2.9,Calculus
+S008,Physics,Thermodynamics,4,5.5,64,Reading,25,81,81,Medium,5.2,Optics
+S029,CS,Data Structures,1,0.5,86,Notes,60,93,100,High,1.3,Databases
+S032,CS,AI,5,7.2,67,Notes,46,53,56,Medium,6.9,Data Structures
+S015,CS,Operating Systems,4,6.7,80,Mock Test,55,78,86,Low,5.2,Data Structures
+S099,CS,Databases,2,2.4,85,Practice,52,68,84,High,3.0,AI
+S080,Economics,Finance,2,4.8,79,Mock Test,49,85,67,High,2.7,Macroeconomics
+S009,Physics,Mechanics,5,8.0,69,Practice,41,89,100,High,6.2,Optics
+S006,Math,Algebra,4,7.4,78,Notes,2,78,84,High,5.2,Probability
+S092,Physics,Thermodynamics,1,1.3,50,Notes,26,48,48,Low,2.2,Mechanics
+S023,Physics,Thermodynamics,3,3.4,54,Mock Test,28,94,87,Low,3.7,Waves
+S078,CS,Algorithms,3,3.6,85,Mock Test,20,41,55,Medium,4.8,Operating Systems
+S099,Math,Geometry,3,4.3,85,Practice,46,89,92,Medium,3.8,Algebra
+S001,Math,Calculus,5,7.0,75,Notes,16,65,86,Low,6.7,Statistics
+S033,CS,Algorithms,3,4.5,73,Video Lecture,40,90,94,High,3.8,AI
+S082,Economics,Econometrics,1,0.7,99,Notes,32,90,80,Medium,1.4,Development
+S088,Economics,Development,3,5.6,51,Practice,6,81,88,Low,4.0,Econometrics
+S036,Physics,Waves,1,2.2,84,Notes,31,88,83,Medium,1.4,Thermodynamics
+S044,Economics,Microeconomics,3,4.6,84,Notes,21,57,45,Low,4.5,Econometrics
+S010,Math,Geometry,4,6.5,43,Reading,34,84,93,Medium,5.1,Algebra
+S019,Economics,Econometrics,3,4.7,88,Mock Test,17,54,62,Low,4.5,Development
+S027,Economics,Finance,4,6.2,85,Mock Test,6,68,81,Low,5.4,Microeconomics
+S012,Physics,Electromagnetism,1,1.2,77,Mock Test,43,59,60,High,2.0,Optics
+S003,Economics,Microeconomics,2,4.1,60,Notes,47,62,74,Low,3.2,Development
+S029,Physics,Mechanics,5,8.0,44,Reading,8,70,87,Medium,6.6,Thermodynamics
+S038,Economics,Microeconomics,1,3.5,83,Video Lecture,19,80,74,Medium,1.6,Econometrics
+S048,CS,Data Structures,3,5.8,83,Mock Test,20,70,63,Low,4.2,Operating Systems
+S006,Physics,Optics,3,5.0,95,Mock Test,51,58,53,Low,4.4,Electromagnetism
+S015,Math,Algebra,5,7.0,97,Notes,15,72,84,High,6.6,Calculus
+S042,Physics,Waves,2,2.5,41,Reading,54,84,87,Low,2.7,Optics
+S063,Physics,Mechanics,2,1.5,83,Practice,4,92,81,Medium,2.6,Electromagnetism
+S006,Math,Algebra,3,4.1,93,Video Lecture,52,45,48,Medium,4.7,Probability
+S026,Physics,Optics,1,1.3,68,Notes,5,68,55,Medium,1.8,Mechanics
+S068,Math,Calculus,5,7.8,46,Practice,40,51,52,Low,7.0,Probability
+S019,Math,Statistics,3,4.0,77,Mock Test,16,86,84,High,3.9,Probability
+S056,Physics,Mechanics,5,8.0,97,Mock Test,50,49,58,Medium,7.0,Thermodynamics
+S076,Physics,Thermodynamics,5,5.7,50,Reading,34,91,88,Medium,6.2,Electromagnetism
+S077,Math,Algebra,2,3.9,53,Reading,54,66,57,Medium,3.1,Calculus
+S010,Physics,Mechanics,1,2.0,49,Reading,49,84,88,Low,1.5,Thermodynamics
+S039,Economics,Finance,3,4.8,43,Mock Test,30,81,90,Medium,4.0,Development
+S074,CS,AI,2,3.0,54,Practice,50,61,52,Medium,3.2,Data Structures
+S018,Economics,Development,3,4.9,66,Practice,17,71,63,Medium,4.2,Econometrics
+S016,CS,Databases,4,6.1,82,Notes,16,53,46,Medium,5.7,Algorithms
+S025,CS,Operating Systems,3,5.3,85,Practice,33,85,90,Medium,3.9,Algorithms
+S015,CS,Data Structures,5,8.0,67,Practice,48,64,69,Medium,6.7,Operating Systems
+S068,Math,Algebra,1,1.4,57,Mock Test,53,90,100,Medium,1.4,Calculus
+S056,Physics,Waves,5,7.9,49,Practice,17,78,100,Medium,6.4,Mechanics
+S020,Physics,Waves,2,4.1,87,Mock Test,22,79,99,Medium,2.8,Electromagnetism
+S035,Economics,Microeconomics,3,4.8,100,Mock Test,56,95,92,Medium,3.7,Finance
+S081,Economics,Macroeconomics,1,3.3,74,Video Lecture,54,50,55,Medium,2.2,Microeconomics
+S076,Physics,Optics,4,6.9,58,Practice,41,42,35,High,6.0,Mechanics
+S079,Economics,Macroeconomics,4,6.8,66,Notes,57,51,33,Medium,5.8,Econometrics
+S081,Physics,Waves,4,6.5,47,Reading,21,74,95,High,5.3,Mechanics
+S025,Physics,Electromagnetism,3,5.0,73,Mock Test,35,42,29,Low,4.8,Mechanics
+S097,Math,Geometry,1,3.9,57,Video Lecture,25,59,67,Medium,2.0,Statistics
+S079,Physics,Waves,5,6.6,49,Video Lecture,3,55,52,High,6.9,Optics
+S045,CS,Databases,3,4.7,81,Mock Test,33,55,69,Medium,4.5,Data Structures
+S088,Economics,Finance,1,1.3,96,Mock Test,5,71,76,Medium,1.8,Microeconomics
+S088,Economics,Development,4,6.5,49,Reading,56,56,62,Low,5.7,Macroeconomics
+S032,CS,Data Structures,5,8.0,73,Video Lecture,39,50,69,High,7.0,Databases
+S012,CS,Operating Systems,1,1.4,44,Video Lecture,10,48,41,Medium,2.2,Data Structures
+S081,Physics,Mechanics,1,2.2,93,Reading,11,53,49,Medium,2.1,Optics
+S025,Economics,Finance,1,0.5,88,Notes,19,51,50,Low,2.2,Development
+S037,Physics,Thermodynamics,2,4.1,42,Notes,6,92,94,Low,2.6,Mechanics
+S048,CS,Data Structures,1,1.7,41,Reading,19,55,46,High,2.1,AI
+S041,Math,Statistics,2,2.8,76,Practice,48,72,88,High,3.0,Algebra
+S065,Economics,Finance,3,7.1,52,Video Lecture,21,62,73,Low,4.4,Development
+S049,Physics,Electromagnetism,2,4.8,64,Practice,3,93,100,Low,2.5,Mechanics
+S031,Physics,Optics,1,0.5,86,Mock Test,44,92,79,Medium,1.4,Thermodynamics
+S057,CS,AI,4,6.1,76,Mock Test,52,53,58,Low,5.7,Operating Systems
+S037,CS,Data Structures,3,4.5,46,Practice,32,75,54,High,4.1,Algorithms
+S023,Economics,Econometrics,4,7.6,100,Reading,10,95,98,Medium,4.9,Development
+S095,Economics,Econometrics,2,1.3,41,Reading,56,60,57,Low,3.2,Microeconomics
+S016,Physics,Mechanics,1,2.4,63,Video Lecture,59,74,83,Medium,1.7,Electromagnetism
+S057,Economics,Macroeconomics,3,5.0,82,Video Lecture,40,61,68,Medium,4.4,Microeconomics
+S029,CS,Databases,3,4.6,95,Notes,23,86,92,Medium,3.9,Data Structures
+S012,Physics,Thermodynamics,1,2.5,71,Mock Test,30,93,94,Medium,1.3,Electromagnetism
+S054,Economics,Microeconomics,5,7.3,65,Video Lecture,7,48,62,High,7.0,Finance
+S028,Physics,Waves,1,2.5,69,Mock Test,27,50,48,High,2.2,Thermodynamics
+S074,Physics,Thermodynamics,3,2.8,45,Video Lecture,27,89,69,Low,3.8,Mechanics
+S032,CS,Data Structures,1,2.1,58,Video Lecture,13,93,85,High,1.3,AI
+S020,Math,Algebra,1,1.6,83,Reading,24,41,44,High,2.4,Probability
+S006,Math,Algebra,5,6.3,50,Video Lecture,32,87,85,Medium,6.3,Probability
+S070,Economics,Finance,4,6.4,55,Reading,54,91,92,Low,5.0,Microeconomics
+S062,Math,Algebra,1,0.8,58,Practice,8,81,79,High,1.6,Geometry
+S020,Physics,Optics,5,8.0,61,Notes,2,84,73,High,6.3,Electromagnetism
+S026,Physics,Optics,4,5.3,67,Notes,29,93,100,Low,4.9,Thermodynamics
+S058,CS,Algorithms,1,2.7,88,Video Lecture,57,93,88,Low,1.3,Operating Systems
+S048,Economics,Microeconomics,5,7.6,74,Practice,51,63,82,Medium,6.7,Macroeconomics
+S096,Physics,Waves,1,3.3,79,Video Lecture,54,43,52,Medium,2.3,Thermodynamics
+S098,Math,Calculus,3,5.3,43,Notes,35,45,54,Medium,4.7,Algebra
+S025,Economics,Development,5,7.2,99,Notes,11,89,91,Medium,6.2,Econometrics
+S047,Economics,Development,5,7.5,54,Reading,51,88,100,Medium,6.2,Microeconomics
+S097,Economics,Development,2,5.1,89,Notes,8,92,100,Medium,2.6,Macroeconomics
+S013,Economics,Finance,4,5.6,40,Video Lecture,41,65,92,High,5.5,Macroeconomics
+S034,Physics,Waves,2,2.5,94,Practice,2,68,69,Low,3.0,Optics
+S001,CS,Data Structures,1,2.9,77,Practice,55,45,56,Low,2.3,Databases
+S067,Math,Probability,2,2.2,57,Mock Test,57,65,79,Medium,3.1,Geometry
+S001,CS,Algorithms,2,2.8,56,Reading,20,95,76,Low,2.5,AI
+S003,CS,Databases,3,5.1,56,Notes,37,77,85,High,4.1,Operating Systems
+S001,Physics,Electromagnetism,5,7.1,80,Reading,25,77,59,High,6.5,Thermodynamics
+S094,Economics,Finance,1,1.3,72,Notes,1,77,93,Medium,1.7,Development
+S099,Physics,Electromagnetism,1,1.3,80,Mock Test,39,49,53,Low,2.2,Thermodynamics
+S019,Math,Geometry,1,0.9,87,Mock Test,12,43,43,Low,2.3,Probability
+S088,Math,Statistics,2,3.1,73,Reading,9,62,71,High,3.2,Algebra
+S031,Economics,Finance,5,8.0,89,Reading,36,83,89,Low,6.3,Econometrics
+S014,Math,Algebra,1,1.2,70,Video Lecture,24,46,42,Medium,2.3,Statistics
+S006,Physics,Thermodynamics,5,8.0,62,Notes,32,84,100,Low,6.3,Mechanics
+S087,Physics,Waves,2,4.9,76,Video Lecture,52,63,55,Low,3.1,Electromagnetism
+S091,CS,AI,4,7.0,43,Reading,14,40,25,High,6.0,Data Structures
+S055,Economics,Macroeconomics,5,8.0,68,Mock Test,1,67,58,Low,6.7,Finance
+S087,Physics,Electromagnetism,3,6.3,93,Mock Test,29,93,100,Low,3.7,Thermodynamics
+S015,Economics,Macroeconomics,2,4.7,57,Video Lecture,40,91,81,High,2.6,Finance
+S021,Math,Calculus,2,2.2,91,Notes,39,93,100,Low,2.5,Probability
+S023,Economics,Econometrics,1,1.9,48,Reading,60,89,93,Medium,1.4,Macroeconomics
+S031,CS,Algorithms,2,3.3,61,Mock Test,43,87,100,Medium,2.7,Operating Systems
+S043,Physics,Waves,2,2.5,91,Mock Test,30,75,80,Medium,2.9,Thermodynamics
+S038,CS,AI,4,5.0,73,Video Lecture,55,49,42,Low,5.8,Algorithms
+S063,CS,AI,5,7.5,87,Notes,36,50,52,Low,7.0,Operating Systems
+S038,Physics,Optics,1,1.7,40,Reading,29,46,40,Medium,2.3,Waves
+S064,Math,Algebra,1,1.8,88,Notes,52,51,61,Medium,2.2,Geometry
+S053,Economics,Development,5,8.0,65,Mock Test,50,44,63,Medium,7.1,Microeconomics
+S014,Economics,Econometrics,5,7.7,49,Video Lecture,52,65,55,Medium,6.7,Microeconomics
+S077,Math,Calculus,1,1.9,79,Practice,2,46,47,Low,2.3,Geometry
+S077,Economics,Macroeconomics,2,3.1,88,Mock Test,20,79,81,Medium,2.8,Finance
+S074,Economics,Microeconomics,2,2.1,52,Notes,45,61,66,High,3.2,Development
+S050,Economics,Development,5,6.6,84,Reading,9,43,28,Medium,7.1,Macroeconomics
+S063,Physics,Optics,4,4.9,74,Practice,16,65,85,Medium,5.5,Electromagnetism
+S080,Economics,Econometrics,1,0.5,69,Practice,2,73,61,Medium,1.7,Macroeconomics
+S008,Physics,Mechanics,2,2.4,40,Notes,34,40,44,High,3.6,Electromagnetism
+S051,Math,Calculus,1,0.7,46,Practice,16,87,95,Medium,1.5,Statistics
+S051,Physics,Thermodynamics,5,8.0,92,Practice,39,86,86,Low,6.3,Optics
+S086,Economics,Development,2,3.2,63,Practice,14,73,88,High,2.9,Finance
+S003,Math,Algebra,5,7.5,79,Reading,54,59,51,High,6.8,Probability
+S061,Math,Geometry,3,5.8,95,Notes,9,88,89,Medium,3.8,Probability
+S057,Math,Probability,5,6.1,52,Video Lecture,41,69,60,High,6.6,Geometry
+S077,Physics,Optics,5,6.2,98,Notes,33,76,75,High,6.5,Mechanics
+S057,Economics,Development,2,2.2,74,Video Lecture,38,65,86,Medium,3.1,Finance
+S050,Physics,Electromagnetism,5,8.0,97,Mock Test,10,95,90,Medium,6.1,Optics
+S077,Physics,Waves,4,6.1,43,Reading,45,49,57,Low,5.8,Electromagnetism
+S066,Physics,Thermodynamics,1,0.5,55,Video Lecture,59,86,94,High,1.5,Electromagnetism
+S067,Math,Probability,3,5.0,77,Video Lecture,56,93,76,High,3.7,Calculus
+S004,CS,Databases,4,6.3,57,Reading,15,63,66,Low,5.5,Operating Systems
+S059,Physics,Waves,3,2.6,58,Notes,23,75,62,Low,4.1,Electromagnetism
+S066,Economics,Macroeconomics,3,5.1,54,Reading,5,67,75,Medium,4.3,Econometrics
+S014,Physics,Optics,3,6.9,68,Notes,32,64,62,Low,4.3,Mechanics
+S004,CS,Algorithms,5,7.4,70,Mock Test,2,89,99,Medium,6.2,AI
+S056,CS,Data Structures,5,7.9,55,Practice,54,80,70,Medium,6.4,Operating Systems
+S093,CS,AI,3,4.8,60,Practice,21,64,79,Medium,4.3,Data Structures
+S023,Physics,Electromagnetism,4,5.6,45,Video Lecture,28,91,79,Medium,5.0,Waves
+S041,CS,Databases,5,5.9,71,Video Lecture,40,87,89,Medium,6.3,Operating Systems
+S011,Physics,Waves,3,2.6,61,Reading,28,54,60,Low,4.5,Thermodynamics
+S022,Physics,Optics,1,1.0,63,Video Lecture,22,47,41,Low,2.3,Mechanics
+S054,Math,Probability,4,7.7,67,Mock Test,24,48,56,High,5.8,Statistics
+S043,CS,Operating Systems,2,4.1,49,Reading,22,57,84,Medium,3.3,Databases
+S002,Physics,Electromagnetism,1,2.4,70,Reading,45,68,55,High,1.8,Thermodynamics
+S036,Physics,Optics,2,3.1,87,Video Lecture,8,48,46,Medium,3.4,Mechanics
+S088,Math,Geometry,2,6.1,61,Mock Test,6,49,73,Low,3.4,Statistics
+S026,Physics,Waves,4,5.7,91,Reading,40,42,46,Low,6.0,Mechanics
+S031,CS,AI,5,7.5,59,Mock Test,59,41,52,Medium,7.2,Data Structures
+S022,Physics,Waves,5,8.0,85,Reading,60,57,59,Low,6.9,Mechanics
+S078,CS,AI,3,4.6,40,Notes,50,57,50,Low,4.5,Operating Systems
+S064,CS,AI,2,4.4,40,Video Lecture,3,91,86,High,2.6,Operating Systems
+S070,CS,Databases,4,6.9,79,Practice,54,78,90,Medium,5.2,Algorithms
+S036,Economics,Econometrics,3,3.5,78,Reading,55,86,81,Low,3.9,Finance
+S018,CS,Databases,3,5.0,55,Mock Test,54,80,83,Low,4.0,Data Structures
+S044,Economics,Microeconomics,2,2.6,100,Reading,28,69,65,High,3.0,Macroeconomics
+S088,Physics,Waves,3,4.2,86,Mock Test,21,75,64,Medium,4.1,Mechanics
+S053,Physics,Mechanics,2,2.7,81,Reading,55,81,86,Low,2.8,Waves
+S066,CS,Algorithms,4,4.5,100,Notes,48,68,77,Low,5.4,Operating Systems
+S070,CS,Databases,4,6.1,42,Practice,1,82,75,High,5.2,AI
+S094,Physics,Electromagnetism,3,4.6,89,Mock Test,19,63,70,Low,4.3,Thermodynamics
+S035,Economics,Microeconomics,3,3.1,93,Video Lecture,3,40,40,Low,4.8,Development
+S007,Math,Calculus,5,7.2,80,Video Lecture,36,57,76,Medium,6.9,Statistics
+S030,Economics,Macroeconomics,1,0.5,87,Notes,47,56,40,Low,2.1,Finance
+S052,Physics,Waves,2,3.5,96,Notes,21,53,64,Medium,3.3,Thermodynamics
+S095,Physics,Optics,3,5.1,100,Notes,17,40,66,Medium,4.8,Waves
+S053,Physics,Optics,1,0.5,42,Reading,16,49,38,Low,2.2,Electromagnetism
+S052,Physics,Electromagnetism,4,4.2,71,Reading,31,78,84,Low,5.2,Thermodynamics
+S084,CS,Algorithms,2,3.0,75,Mock Test,11,70,82,Medium,3.0,Databases
+S077,CS,Algorithms,2,2.7,62,Practice,12,89,99,Medium,2.6,Databases
+S011,Economics,Microeconomics,5,6.7,93,Mock Test,37,61,66,High,6.8,Finance
+S017,Math,Algebra,5,6.4,56,Practice,12,85,90,Medium,6.3,Statistics
+S082,CS,Algorithms,5,7.8,83,Practice,40,85,74,Medium,6.3,Databases
+S089,CS,Algorithms,5,8.0,62,Mock Test,3,45,65,Low,7.1,Data Structures
+S043,Math,Geometry,5,5.9,45,Video Lecture,40,44,69,Low,7.1,Calculus
+S037,Math,Algebra,2,3.8,78,Practice,27,72,79,Medium,3.0,Calculus
+S027,Physics,Mechanics,1,4.3,84,Video Lecture,50,57,56,Medium,2.1,Optics
+S061,Math,Probability,1,1.8,62,Mock Test,40,81,95,High,1.6,Statistics
+S051,Economics,Microeconomics,5,7.3,91,Practice,5,55,37,Medium,6.9,Development
+S073,Physics,Optics,3,5.0,53,Video Lecture,14,80,76,Medium,4.0,Electromagnetism
+S096,CS,Data Structures,4,5.2,44,Practice,31,90,100,High,5.0,Algorithms
+S047,Physics,Electromagnetism,1,2.2,77,Reading,52,74,63,Low,1.7,Optics
+S025,Math,Algebra,2,1.9,60,Notes,16,49,49,High,3.4,Calculus
+S056,CS,Operating Systems,4,5.7,57,Notes,30,88,100,High,5.0,Algorithms
+S036,Physics,Waves,3,5.7,62,Notes,22,51,57,High,4.6,Optics
+S078,Math,Algebra,5,7.6,60,Mock Test,15,58,63,High,6.8,Statistics
+S083,Economics,Development,2,3.4,45,Mock Test,49,77,94,High,2.9,Microeconomics
+S066,Economics,Econometrics,2,4.1,76,Notes,11,75,68,High,2.9,Microeconomics
+S029,Physics,Optics,1,2.8,79,Notes,56,41,48,Low,2.4,Mechanics
+S087,Math,Statistics,1,1.9,62,Practice,32,95,100,High,1.3,Algebra
+S022,Economics,Econometrics,3,5.5,78,Video Lecture,60,89,99,Low,3.8,Finance
+S007,Physics,Mechanics,3,3.9,68,Practice,53,69,73,Low,4.2,Optics
+S029,CS,AI,2,3.1,61,Mock Test,35,76,86,High,2.9,Data Structures
+S036,Economics,Development,5,7.7,61,Practice,45,45,35,Medium,7.1,Macroeconomics
+S010,Math,Statistics,4,8.0,71,Reading,14,67,78,Medium,5.5,Algebra
+S058,Math,Statistics,3,3.6,78,Mock Test,18,75,77,Low,4.1,Algebra
+S025,Physics,Electromagnetism,4,6.0,43,Mock Test,52,58,51,Low,5.6,Waves
+S077,Math,Probability,2,4.8,55,Reading,1,94,100,Medium,2.5,Algebra
+S062,Physics,Optics,4,7.1,47,Notes,45,57,53,Low,5.7,Electromagnetism
+S012,Physics,Waves,4,4.6,54,Reading,43,76,74,Medium,5.3,Mechanics
+S022,Physics,Electromagnetism,5,7.0,76,Reading,41,88,92,High,6.2,Optics
+S034,Physics,Mechanics,5,6.6,57,Practice,44,51,43,Low,7.0,Thermodynamics
+S070,Physics,Mechanics,1,1.0,87,Video Lecture,22,85,91,High,1.5,Thermodynamics
+S024,CS,Data Structures,4,5.6,79,Reading,55,88,87,High,5.0,Algorithms
+S057,Physics,Electromagnetism,4,6.5,41,Practice,38,52,59,Low,5.8,Optics
+S065,Math,Algebra,1,0.5,67,Notes,10,48,49,Medium,2.2,Probability
+S090,Economics,Microeconomics,2,1.2,62,Video Lecture,27,72,76,Low,3.0,Econometrics
+S006,Math,Statistics,5,6.7,94,Notes,21,82,99,Low,6.4,Geometry
+S100,Physics,Mechanics,3,4.5,58,Notes,47,61,50,Low,4.4,Thermodynamics
+S021,Economics,Development,3,3.9,91,Video Lecture,21,81,79,Medium,4.0,Macroeconomics
+S054,Physics,Mechanics,4,4.8,52,Reading,42,92,96,Medium,5.0,Waves
+S072,Economics,Finance,2,3.6,92,Reading,11,56,67,Medium,3.3,Microeconomics
+S081,CS,Data Structures,3,4.6,100,Mock Test,13,74,68,High,4.1,Databases
+S088,Economics,Finance,4,6.6,46,Reading,21,41,55,Low,6.0,Microeconomics
+S039,Math,Algebra,2,3.1,51,Practice,34,54,65,Medium,3.3,Probability
+S074,Economics,Econometrics,2,2.3,96,Reading,33,43,46,High,3.5,Macroeconomics
+S067,CS,Databases,4,5.5,41,Reading,48,41,23,Medium,6.0,AI
+S047,CS,Data Structures,5,7.0,42,Practice,44,77,90,High,6.5,Operating Systems
+S059,CS,Algorithms,1,1.7,41,Practice,51,48,49,High,2.2,Data Structures
+S075,CS,Algorithms,5,8.0,51,Practice,18,87,93,High,6.3,Data Structures
+S036,CS,Operating Systems,1,1.4,75,Notes,37,68,74,High,1.8,AI
+S007,Economics,Macroeconomics,2,2.6,40,Notes,60,76,64,High,2.9,Microeconomics
+S058,Math,Algebra,5,8.0,49,Practice,22,57,61,Medium,6.9,Statistics
+S044,Physics,Mechanics,4,6.0,61,Video Lecture,40,54,56,Medium,5.7,Thermodynamics
+S025,Physics,Waves,5,8.0,73,Video Lecture,15,81,90,High,6.4,Electromagnetism
+S060,Economics,Finance,3,4.7,72,Notes,41,47,42,High,4.7,Development
+S058,Economics,Econometrics,5,7.6,93,Video Lecture,42,77,62,Medium,6.5,Microeconomics
+S035,CS,Algorithms,3,5.5,42,Video Lecture,60,87,87,Low,3.9,Operating Systems
+S096,Economics,Econometrics,2,3.7,89,Video Lecture,8,74,58,Medium,2.9,Finance
+S049,Economics,Macroeconomics,5,6.8,95,Reading,36,44,56,Medium,7.1,Econometrics
+S052,Math,Probability,2,3.7,68,Notes,23,55,60,Medium,3.3,Calculus
+S074,Economics,Econometrics,4,6.6,72,Practice,8,95,100,Low,4.9,Finance
+S007,Economics,Microeconomics,3,5.0,54,Mock Test,56,51,65,Low,4.6,Finance
+S028,Math,Calculus,5,7.5,71,Practice,42,40,44,Medium,7.2,Geometry
+S006,Math,Algebra,4,6.0,100,Notes,42,91,96,Medium,5.0,Statistics
+S087,Physics,Mechanics,1,2.0,89,Video Lecture,19,88,94,Medium,1.4,Thermodynamics
+S059,Physics,Thermodynamics,1,1.5,53,Practice,55,93,100,High,1.3,Optics
+S033,CS,Databases,2,4.1,58,Video Lecture,29,76,78,High,2.9,Operating Systems
+S002,CS,Databases,4,6.4,53,Reading,39,62,90,Medium,5.6,Operating Systems
+S056,Math,Probability,3,4.1,75,Mock Test,37,43,49,High,4.7,Geometry
+S003,Physics,Mechanics,3,6.2,76,Video Lecture,35,72,86,High,4.2,Optics
+S098,Physics,Optics,2,3.1,80,Notes,37,84,95,Medium,2.7,Thermodynamics
+S061,Physics,Electromagnetism,5,6.1,42,Notes,39,89,100,Medium,6.2,Mechanics
+S042,Math,Probability,4,8.0,69,Mock Test,51,90,84,Medium,5.0,Statistics
+S093,Economics,Development,5,5.2,44,Notes,1,45,47,Medium,7.1,Finance
+S041,Math,Probability,3,4.9,60,Video Lecture,38,86,88,Low,3.9,Calculus
+S078,Physics,Optics,4,5.8,57,Practice,50,63,68,High,5.5,Thermodynamics
+S004,Economics,Macroeconomics,1,1.9,46,Reading,48,56,53,High,2.1,Microeconomics
+S023,Economics,Finance,3,6.7,69,Video Lecture,45,77,94,Medium,4.1,Microeconomics
+S024,CS,Databases,4,5.0,82,Practice,19,88,83,Medium,5.0,Data Structures
+S053,Economics,Microeconomics,5,6.9,69,Reading,43,55,57,Medium,6.9,Econometrics
+S069,Physics,Mechanics,4,5.8,41,Video Lecture,13,63,66,High,5.5,Electromagnetism
+S077,Economics,Development,2,2.8,96,Mock Test,41,68,54,Medium,3.0,Microeconomics
+S050,Math,Algebra,4,6.2,83,Practice,24,95,88,Medium,4.9,Statistics
+S014,Math,Calculus,1,1.9,79,Notes,52,48,55,High,2.2,Probability
+S020,Physics,Mechanics,5,8.0,84,Reading,9,62,67,Medium,6.8,Electromagnetism
+S096,Economics,Finance,1,1.4,50,Notes,59,82,92,Medium,1.6,Development
+S009,Physics,Electromagnetism,1,1.2,64,Video Lecture,13,65,65,Low,1.9,Optics
+S055,CS,Operating Systems,3,6.0,55,Mock Test,8,50,48,Medium,4.6,Algorithms
+S072,Economics,Microeconomics,2,4.1,40,Video Lecture,55,77,79,Medium,2.9,Econometrics
+S013,Physics,Mechanics,2,1.3,59,Notes,6,74,79,Low,2.9,Thermodynamics
+S080,CS,Data Structures,3,4.8,50,Reading,48,66,72,Low,4.3,Algorithms
+S056,CS,Data Structures,2,3.2,77,Reading,18,50,49,Low,3.4,AI
+S060,CS,Data Structures,1,0.5,59,Video Lecture,58,91,100,Low,1.4,Algorithms
+S002,Math,Statistics,5,7.9,76,Video Lecture,20,77,56,Low,6.5,Calculus
+S043,Economics,Finance,3,4.5,80,Reading,13,88,83,High,3.8,Microeconomics
+S017,Physics,Waves,3,2.7,59,Notes,29,94,100,Medium,3.7,Electromagnetism
+S041,Physics,Electromagnetism,2,2.9,58,Video Lecture,59,86,72,Medium,2.7,Thermodynamics
+S024,Math,Probability,3,5.8,86,Practice,46,85,78,Low,3.9,Statistics
+S079,Physics,Mechanics,3,3.6,52,Mock Test,55,66,62,Medium,4.3,Thermodynamics
+S007,Economics,Macroeconomics,5,6.9,42,Video Lecture,19,63,81,Medium,6.7,Econometrics
+S071,Physics,Optics,5,7.4,99,Practice,44,76,87,High,6.5,Thermodynamics
+S011,Economics,Macroeconomics,1,1.0,94,Mock Test,31,63,68,High,1.9,Development
+S016,Economics,Development,3,3.6,44,Notes,9,73,77,Low,4.1,Macroeconomics
+S063,Math,Calculus,4,6.0,43,Video Lecture,57,55,47,Medium,5.7,Probability
+S003,Math,Calculus,5,7.1,82,Notes,20,83,79,Medium,6.3,Statistics
+S081,CS,AI,4,5.2,71,Practice,33,52,73,Low,5.8,Databases
+S084,CS,Databases,5,7.6,70,Video Lecture,32,84,71,Medium,6.3,Algorithms
+S082,Economics,Finance,5,7.7,83,Mock Test,48,85,89,Low,6.3,Econometrics
+S060,Economics,Development,5,7.6,62,Reading,19,87,84,Medium,6.3,Microeconomics
+S017,Physics,Optics,1,1.6,62,Mock Test,16,48,53,Low,2.2,Mechanics
+S098,Economics,Microeconomics,4,8.0,72,Mock Test,43,94,91,Low,4.9,Econometrics
+S057,CS,Databases,1,1.5,75,Mock Test,6,47,46,Medium,2.3,Operating Systems
+S003,Physics,Waves,5,7.4,61,Video Lecture,50,76,94,Low,6.5,Mechanics
+S017,Math,Probability,5,8.0,88,Practice,5,49,44,Low,7.0,Geometry
+S095,Physics,Optics,2,2.2,79,Reading,46,67,70,Low,3.1,Waves
+S073,Economics,Finance,5,8.0,100,Video Lecture,4,78,100,Low,6.4,Econometrics
+S099,Math,Calculus,4,7.1,44,Practice,57,71,70,Medium,5.4,Algebra
+S067,Economics,Development,1,0.5,97,Notes,32,64,77,Low,1.9,Econometrics
+S044,Math,Algebra,5,7.4,82,Reading,31,82,90,Medium,6.4,Statistics
+S062,Physics,Optics,2,4.3,57,Mock Test,23,89,91,Medium,2.6,Mechanics
+S018,Math,Statistics,4,5.8,98,Practice,22,73,59,Low,5.3,Algebra
+S079,CS,Databases,3,3.9,60,Video Lecture,55,67,78,Low,4.3,Operating Systems
+S074,Physics,Thermodynamics,4,7.6,72,Practice,21,76,69,Low,5.3,Mechanics
+S033,Economics,Finance,4,5.4,46,Mock Test,6,75,54,Low,5.3,Microeconomics
+S069,Economics,Microeconomics,1,2.4,44,Practice,25,63,55,Low,1.9,Macroeconomics
+S092,Economics,Microeconomics,2,4.2,78,Notes,48,80,84,High,2.8,Finance
+S079,Economics,Development,1,1.9,66,Notes,4,49,44,High,2.2,Macroeconomics
+S096,Math,Algebra,3,4.1,95,Notes,58,84,81,Low,3.9,Geometry
+S057,Economics,Development,1,2.3,61,Video Lecture,17,67,60,Low,1.9,Finance
+S043,Math,Geometry,3,3.5,75,Mock Test,36,79,84,Medium,4.0,Calculus
+S090,Math,Geometry,4,4.3,99,Mock Test,50,56,63,Low,5.7,Statistics
+S069,Math,Calculus,1,0.5,76,Reading,54,80,84,High,1.6,Algebra
+S029,CS,Algorithms,5,7.6,78,Notes,48,63,92,Medium,6.7,Operating Systems
+S064,CS,Operating Systems,4,5.4,74,Reading,52,49,52,High,5.8,Databases
+S057,CS,Algorithms,2,2.8,66,Reading,18,40,34,Low,3.6,Data Structures
+S043,CS,Databases,3,4.0,63,Video Lecture,13,53,66,Medium,4.5,Operating Systems
+S064,Math,Calculus,5,7.4,56,Reading,43,74,98,Medium,6.5,Geometry
+S044,Economics,Microeconomics,1,0.9,40,Notes,12,44,34,Medium,2.3,Econometrics
+S051,CS,Algorithms,4,6.5,80,Mock Test,45,95,100,High,4.9,Databases
+S074,Physics,Mechanics,1,2.6,99,Video Lecture,27,61,63,High,2.0,Electromagnetism
+S065,CS,Data Structures,3,4.3,80,Practice,49,81,81,Medium,4.0,AI
+S046,Math,Probability,2,3.4,57,Practice,3,64,64,Medium,3.1,Algebra
+S013,Physics,Optics,4,7.9,92,Reading,52,83,96,Medium,5.1,Thermodynamics
+S051,Physics,Optics,5,8.0,68,Mock Test,9,64,62,Medium,6.7,Mechanics
+S029,Math,Probability,5,6.2,89,Notes,42,53,66,Medium,6.9,Geometry
+S099,Physics,Mechanics,1,2.7,42,Practice,50,89,88,Low,1.4,Electromagnetism
+S083,Physics,Mechanics,5,8.0,42,Reading,24,70,74,Medium,6.6,Optics
+S097,Math,Statistics,2,3.6,93,Practice,4,90,95,Low,2.6,Calculus
+S077,Math,Calculus,5,8.0,64,Mock Test,26,67,64,Medium,6.7,Geometry
+S081,CS,AI,1,1.6,53,Video Lecture,13,62,72,Low,2.0,Operating Systems
+S009,Math,Geometry,5,5.8,93,Mock Test,27,68,75,Medium,6.6,Statistics
+S055,Economics,Econometrics,5,6.1,88,Notes,25,95,83,Low,6.1,Finance
+S040,CS,Data Structures,4,6.2,44,Reading,54,92,100,Low,5.0,Databases
+S042,Economics,Development,3,4.7,79,Video Lecture,26,94,100,Medium,3.7,Macroeconomics
+S066,Math,Statistics,1,0.9,64,Practice,55,48,45,Low,2.2,Calculus
+S050,Physics,Mechanics,1,0.6,74,Reading,13,42,50,Medium,2.4,Thermodynamics
+S046,Math,Geometry,5,7.3,80,Mock Test,56,68,65,Medium,6.6,Probability
+S067,CS,Data Structures,3,2.8,84,Mock Test,22,72,76,High,4.2,Algorithms
+S045,Math,Geometry,4,4.8,83,Mock Test,16,81,93,Low,5.2,Statistics
+S073,Economics,Econometrics,4,4.9,74,Reading,58,55,33,High,5.7,Development
+S047,Math,Probability,2,3.7,92,Reading,44,69,60,Low,3.0,Algebra
+S075,Math,Geometry,1,2.8,46,Video Lecture,1,75,94,Low,1.7,Statistics
+S098,Economics,Macroeconomics,4,6.3,71,Video Lecture,20,70,84,Low,5.4,Finance
+S050,Math,Calculus,3,3.8,56,Mock Test,49,87,100,Medium,3.9,Statistics
+S081,Math,Calculus,1,2.5,74,Reading,43,79,79,High,1.6,Algebra
+S029,Economics,Development,3,3.9,73,Video Lecture,37,80,62,Medium,4.0,Microeconomics
+S059,CS,Operating Systems,4,6.4,77,Video Lecture,59,67,58,High,5.5,AI
+S040,CS,Data Structures,3,4.4,44,Practice,30,81,91,Medium,4.0,Algorithms
+S053,Economics,Finance,4,6.6,53,Practice,45,68,75,Medium,5.4,Econometrics
+S036,Physics,Mechanics,3,4.0,65,Notes,6,84,99,Medium,3.9,Electromagnetism
+S057,Economics,Microeconomics,3,4.1,84,Reading,33,67,65,High,4.3,Macroeconomics
+S065,Economics,Macroeconomics,3,4.3,63,Video Lecture,54,94,100,Medium,3.7,Development
+S062,Economics,Finance,1,1.8,85,Mock Test,56,66,78,Medium,1.9,Macroeconomics
+S079,CS,AI,4,6.8,75,Reading,2,66,95,Medium,5.5,Databases
+S007,Math,Probability,5,6.7,54,Practice,48,61,60,Low,6.8,Statistics
+S090,CS,Operating Systems,2,4.0,53,Notes,39,57,58,Medium,3.3,Databases
+S029,Physics,Waves,3,4.4,51,Reading,35,67,61,High,4.3,Optics
+S087,Math,Algebra,1,0.5,84,Notes,27,84,73,Low,1.5,Probability
+S095,Physics,Mechanics,3,7.1,92,Mock Test,31,54,76,Medium,4.5,Waves
+S017,CS,Databases,1,0.5,100,Practice,49,48,37,Medium,2.2,Operating Systems
+S096,Physics,Electromagnetism,1,3.4,50,Video Lecture,38,89,97,Medium,1.4,Thermodynamics
+S066,Economics,Development,3,4.1,51,Video Lecture,37,84,95,High,3.9,Macroeconomics
+S025,Physics,Thermodynamics,1,0.5,60,Mock Test,58,44,41,High,2.3,Waves
+S045,Physics,Waves,3,5.1,50,Practice,12,83,85,Medium,3.9,Electromagnetism
+S053,Economics,Development,2,3.0,85,Mock Test,24,60,60,Medium,3.2,Microeconomics
+S038,Economics,Microeconomics,3,6.0,83,Mock Test,59,71,78,Medium,4.2,Econometrics
+S014,Economics,Econometrics,1,0.7,74,Video Lecture,42,91,78,Low,1.4,Macroeconomics
+S036,Economics,Macroeconomics,2,2.0,43,Video Lecture,38,84,93,High,2.7,Development
+S018,Economics,Econometrics,5,6.8,96,Practice,47,83,84,High,6.3,Finance
+S036,Physics,Waves,1,0.5,95,Mock Test,52,84,54,Medium,1.5,Electromagnetism
+S082,Math,Statistics,5,8.0,45,Mock Test,23,84,81,Low,6.3,Algebra
+S076,CS,Databases,2,3.7,68,Video Lecture,50,73,64,Medium,2.9,Operating Systems
+S023,Physics,Thermodynamics,1,1.5,46,Notes,35,45,54,Medium,2.3,Waves
+S075,Economics,Microeconomics,3,3.8,47,Reading,32,83,91,High,3.9,Macroeconomics
+S037,Math,Calculus,5,7.3,97,Video Lecture,21,91,100,High,6.2,Probability
+S066,Physics,Optics,5,6.8,99,Mock Test,27,74,71,Low,6.5,Electromagnetism
+S065,CS,Data Structures,4,5.2,68,Reading,26,85,88,Medium,5.1,Algorithms
+S050,Physics,Electromagnetism,4,6.4,64,Mock Test,23,78,84,Low,5.2,Thermodynamics
+S047,Economics,Microeconomics,2,2.6,65,Practice,47,66,50,High,3.1,Development
+S092,Economics,Macroeconomics,1,2.1,82,Practice,13,52,53,High,2.2,Development
+S039,Physics,Mechanics,4,4.0,48,Practice,50,44,48,Medium,5.9,Thermodynamics
+S056,Physics,Mechanics,3,4.4,80,Notes,46,87,85,Medium,3.9,Optics
+S027,CS,Databases,3,4.6,75,Practice,52,61,59,Medium,4.4,Data Structures
+S052,Economics,Development,3,4.8,100,Video Lecture,28,85,97,High,3.9,Econometrics
+S081,Economics,Finance,4,6.8,74,Reading,3,68,86,High,5.4,Development
+S070,Math,Statistics,5,6.6,63,Notes,47,41,58,Low,7.2,Geometry
+S027,Physics,Optics,1,1.0,99,Notes,6,45,41,Low,2.3,Waves
+S041,Economics,Econometrics,2,2.1,63,Notes,15,82,93,Medium,2.8,Microeconomics
+S078,Physics,Electromagnetism,2,1.3,44,Reading,23,43,36,High,3.5,Optics
+S086,Physics,Thermodynamics,2,2.3,60,Video Lecture,10,51,67,Medium,3.4,Mechanics
+S015,CS,Operating Systems,5,6.3,81,Notes,40,70,64,Low,6.6,Databases
+S005,Economics,Microeconomics,4,6.8,77,Practice,22,84,95,Low,5.1,Macroeconomics
+S058,Physics,Optics,2,3.3,98,Notes,33,93,100,High,2.5,Electromagnetism
+S054,CS,AI,3,5.7,41,Practice,43,85,79,Medium,3.9,Databases
+S052,Physics,Electromagnetism,3,5.1,91,Practice,34,59,63,Medium,4.4,Optics
+S043,Economics,Microeconomics,2,4.0,42,Video Lecture,56,65,63,Low,3.1,Finance
+S077,Economics,Microeconomics,5,7.5,65,Mock Test,6,56,68,Medium,6.9,Finance
+S098,Economics,Microeconomics,3,5.7,90,Mock Test,11,86,90,Low,3.9,Econometrics
+S053,Physics,Optics,4,5.5,100,Reading,6,87,79,Low,5.1,Thermodynamics
+S047,CS,Algorithms,1,2.3,40,Practice,21,73,69,High,1.7,AI
+S060,Physics,Thermodynamics,5,8.0,75,Reading,46,76,78,Medium,6.5,Waves
+S057,Physics,Optics,4,6.6,41,Video Lecture,51,93,100,Medium,4.9,Waves
+S016,Physics,Waves,3,6.1,83,Practice,50,91,83,Medium,3.8,Optics
+S018,Physics,Mechanics,4,6.5,60,Reading,40,63,79,Medium,5.5,Electromagnetism
+S002,Math,Probability,3,5.1,100,Video Lecture,28,48,43,High,4.6,Calculus
+S081,Math,Geometry,4,6.4,67,Notes,34,45,57,Low,5.9,Calculus
+S086,Physics,Thermodynamics,3,4.0,71,Practice,36,94,98,Medium,3.7,Mechanics
+S093,CS,AI,1,0.7,43,Video Lecture,20,87,71,Low,1.5,Operating Systems
+S007,CS,Data Structures,4,5.5,97,Notes,16,51,51,High,5.8,AI
+S098,Math,Calculus,2,2.7,96,Practice,3,47,53,High,3.5,Probability
+S005,Economics,Econometrics,1,2.7,67,Practice,53,88,87,Low,1.4,Development
+S014,Economics,Finance,2,2.8,55,Practice,24,68,73,Medium,3.0,Econometrics
+S051,CS,Operating Systems,2,3.0,74,Video Lecture,20,81,79,Medium,2.8,Databases
+S061,Math,Probability,1,2.9,67,Video Lecture,4,44,44,Low,2.3,Statistics
+S037,CS,Databases,1,0.8,65,Mock Test,17,44,22,High,2.3,AI
+S013,Economics,Microeconomics,3,3.4,92,Mock Test,35,90,79,Low,3.8,Econometrics
+S056,Math,Calculus,3,4.8,79,Video Lecture,1,59,69,High,4.4,Geometry
+S044,Economics,Finance,2,1.8,81,Practice,57,54,58,High,3.3,Macroeconomics
+S083,Math,Calculus,5,6.9,96,Notes,58,56,42,High,6.9,Geometry
+S049,Physics,Mechanics,2,5.4,42,Practice,40,61,64,Medium,3.2,Waves
+S041,CS,Algorithms,5,6.4,55,Practice,36,84,84,High,6.3,Data Structures
+S050,Physics,Thermodynamics,4,5.5,92,Practice,1,82,93,Medium,5.2,Mechanics
+S019,Physics,Mechanics,3,3.7,76,Mock Test,12,58,59,Low,4.4,Electromagnetism
+S055,Physics,Mechanics,1,1.6,78,Reading,4,77,80,Medium,1.7,Electromagnetism
+S063,CS,Databases,2,2.8,83,Reading,40,65,81,High,3.1,Algorithms
+S100,Economics,Finance,4,6.4,98,Notes,46,73,75,High,5.3,Development
+S044,Physics,Mechanics,3,6.0,100,Video Lecture,60,79,72,Low,4.0,Electromagnetism
+S006,Economics,Microeconomics,4,6.5,96,Practice,54,82,96,Low,5.2,Development
+S058,CS,AI,3,3.8,91,Video Lecture,2,79,74,Medium,4.0,Algorithms
+S069,Economics,Development,5,8.0,90,Mock Test,6,51,46,Medium,7.0,Macroeconomics
+S070,Physics,Thermodynamics,1,2.2,51,Mock Test,30,71,57,Medium,1.8,Optics
+S044,Math,Probability,5,6.1,67,Mock Test,53,69,56,Medium,6.6,Calculus
+S023,CS,Algorithms,3,4.3,45,Reading,52,90,97,Medium,3.8,Data Structures
+S095,Math,Probability,3,5.3,93,Video Lecture,11,45,48,Medium,4.7,Statistics
+S054,Physics,Mechanics,2,1.2,82,Reading,6,46,52,High,3.5,Waves
+S081,Math,Probability,4,5.2,50,Video Lecture,24,74,71,Medium,5.3,Algebra
+S013,Economics,Econometrics,5,8.0,91,Reading,36,85,87,High,6.3,Development
+S052,CS,Operating Systems,5,8.0,96,Notes,17,89,90,High,6.2,Algorithms
+S013,CS,Algorithms,1,2.0,81,Video Lecture,15,47,42,Low,2.3,Data Structures
+S080,CS,Data Structures,1,2.5,60,Notes,32,70,63,Medium,1.8,Databases
+S036,Math,Calculus,5,7.5,74,Reading,37,72,72,Low,6.6,Statistics
+S071,Physics,Thermodynamics,5,6.9,91,Reading,26,41,44,High,7.2,Waves
+S059,Physics,Electromagnetism,2,2.9,70,Mock Test,12,75,64,High,2.9,Optics
+S090,CS,Data Structures,3,4.2,85,Mock Test,52,78,85,Medium,4.0,Databases
+S050,Physics,Optics,3,4.1,50,Mock Test,21,90,92,High,3.8,Electromagnetism
+S018,CS,Algorithms,2,2.7,95,Video Lecture,24,82,63,Low,2.8,AI
+S097,Math,Statistics,1,1.7,61,Video Lecture,1,42,23,Medium,2.4,Geometry
+S041,Physics,Mechanics,4,5.8,64,Mock Test,46,54,68,High,5.7,Optics
+S011,CS,Data Structures,1,2.8,71,Mock Test,18,60,77,High,2.0,Databases
+S008,Math,Calculus,4,5.4,86,Notes,14,73,87,High,5.3,Geometry
+S078,Physics,Optics,2,4.5,51,Mock Test,46,41,39,High,3.6,Thermodynamics
+S054,Physics,Thermodynamics,2,3.7,73,Mock Test,7,42,49,High,3.6,Mechanics
+S027,Economics,Macroeconomics,4,4.6,72,Notes,21,57,71,Low,5.7,Microeconomics
+S030,Math,Geometry,1,0.8,98,Practice,17,61,49,High,2.0,Probability
+S090,Math,Geometry,3,3.9,66,Reading,30,40,34,Low,4.8,Statistics
+S079,Economics,Development,4,6.1,50,Mock Test,9,51,86,Medium,5.8,Microeconomics
+S044,Economics,Econometrics,2,1.7,42,Video Lecture,60,62,60,High,3.2,Development
+S067,Math,Calculus,4,5.0,69,Practice,51,45,53,High,5.9,Statistics
+S018,Economics,Microeconomics,5,7.9,51,Practice,3,95,90,Medium,6.1,Econometrics
+S024,Physics,Electromagnetism,4,8.0,56,Reading,38,49,56,Medium,5.8,Mechanics
+S049,Math,Probability,2,2.4,83,Practice,9,74,100,Medium,2.9,Algebra
+S025,Economics,Development,5,8.0,59,Notes,53,59,58,Medium,6.8,Macroeconomics
+S071,CS,Algorithms,1,0.8,69,Mock Test,13,43,42,High,2.3,Operating Systems
+S097,Math,Statistics,4,7.7,82,Notes,48,74,70,High,5.3,Geometry
+S036,Physics,Electromagnetism,4,6.6,45,Notes,47,85,80,High,5.1,Waves
+S022,Economics,Econometrics,1,0.5,94,Video Lecture,40,55,46,Low,2.1,Finance
+S081,CS,Databases,1,2.6,47,Practice,35,74,81,Medium,1.7,AI
+S063,CS,Databases,3,4.6,62,Mock Test,59,42,40,Low,4.8,Data Structures
+S021,Math,Algebra,4,6.6,68,Video Lecture,7,72,86,Low,5.4,Calculus
+S049,CS,Databases,1,1.0,49,Mock Test,15,42,43,Medium,2.4,Operating Systems
+S056,CS,Operating Systems,1,3.0,66,Video Lecture,30,83,86,Low,1.5,Data Structures
+S042,CS,Operating Systems,3,4.6,77,Practice,23,42,35,Low,4.8,AI
+S035,Math,Geometry,1,1.9,70,Notes,22,54,52,Medium,2.1,Probability
+S018,Math,Statistics,5,8.0,55,Mock Test,32,69,87,Low,6.6,Geometry
+S076,Physics,Waves,4,6.0,77,Video Lecture,42,84,75,Medium,5.1,Electromagnetism
+S045,Economics,Finance,1,2.2,63,Mock Test,23,63,55,Medium,1.9,Microeconomics
+S093,CS,Algorithms,4,5.3,83,Notes,11,75,89,Low,5.3,Data Structures
+S009,CS,Operating Systems,2,3.1,98,Reading,44,64,57,Medium,3.1,Algorithms
+S034,CS,Data Structures,1,2.5,56,Video Lecture,6,48,63,Medium,2.2,Operating Systems
+S100,Economics,Development,4,5.8,94,Reading,7,57,62,High,5.7,Econometrics
+S097,Economics,Macroeconomics,3,3.8,60,Notes,48,44,44,High,4.7,Development
+S065,CS,AI,3,4.3,56,Reading,32,89,91,Medium,3.8,Operating Systems
+S012,Math,Algebra,1,0.8,45,Video Lecture,42,86,72,High,1.5,Statistics
+S030,Economics,Microeconomics,5,6.6,96,Reading,49,70,64,Medium,6.6,Finance
+S075,CS,Databases,1,1.0,66,Practice,7,63,57,Low,1.9,Algorithms
+S002,Physics,Waves,4,6.8,51,Practice,58,41,37,Medium,6.0,Optics
+S065,CS,Databases,4,6.7,40,Mock Test,25,95,100,Low,4.9,Algorithms
+S002,Math,Probability,3,2.6,69,Notes,29,78,76,Medium,4.0,Statistics
+S036,CS,Algorithms,5,8.0,64,Mock Test,45,45,71,Medium,7.1,Data Structures

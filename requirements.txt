@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+flask
+mysql-connector-python
+flask-cors
+xgboost

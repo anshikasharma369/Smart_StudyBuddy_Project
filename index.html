@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Smart Study Buddy — AI Learning Companion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --bg: #0f1021;
+  --card: #141528;
+  --muted: #aab2d5;
+  --text: #e9ecff;
+  --primary: #6c63ff;
+  --primary-2:#5b8dee;
+  --accent: #ff7ac3;
+  --success:#21d4a3;
+  --warn:#ffb34d;
+  --danger:#ff6b6b;
+  --glass: rgba(255,255,255,0.08);
+  --border: rgba(255,255,255,0.15);
+  --shadow: 0 15px 35px rgba(0,0,0,0.35);
+  --radius: 18px;
+  --radius-sm:12px;
+  --gradient: radial-gradient(1200px 600px at -10% -10%, #8a7dff33, transparent 40%),
+              radial-gradient(900px 500px at 110% 10%, #ff69b422, transparent 45%),
+              radial-gradient(1000px 600px at 50% 120%, #00e5ff22, transparent 40%),
+              linear-gradient(180deg,#10122b 0%, #0b0c1a 60%, #0b0c1a 100%);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family:Poppins, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--gradient); color: var(--text);
+}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ================= NAVBAR ================= */
+header{
+  position:sticky; top:0; z-index:50;
+  backdrop-filter: saturate(160%) blur(10px);
+  background: linear-gradient(180deg, rgba(16,18,43,.75), rgba(16,18,43,.35));
+  border-bottom:1px solid var(--border);
+}
+.nav{
+  height:72px; display:flex; align-items:center; justify-content:space-between; gap:16px;
+}
+.brand{
+  display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.3px; font-size:1.1rem;
+}
+.brand .logo{
+  width:40px;height:40px; display:grid; place-items:center; border-radius:12px;
+  background: conic-gradient(from 210deg at 50% 50%, #6c63ff, #5b8dee, #21d4a3, #ff7ac3, #6c63ff);
+  color:white; box-shadow:0 6px 18px #6c63ff33;
+}
+.navlinks{display:flex; gap:22px; align-items:center}
+.navlinks a{
+  color:var(--muted); text-decoration:none; font-weight:600; font-size:.95rem;
+  padding:10px 12px; border-radius:10px; transition:.2s ease color, .2s ease background;
+}
+.navlinks a:hover{color:#fff; background:var(--glass)}
+.actions{display:flex; gap:10px}
+.btn{
+  border:1px solid var(--border); background:var(--glass); color:#fff;
+  padding:10px 16px; border-radius:12px; font-weight:700; cursor:pointer; transition:transform .12s ease, background .2s;
+}
+.btn:hover{transform:translateY(-2px); background:rgba(255,255,255,0.12)}
+.btn-primary{
+  border:none; background: linear-gradient(135deg, var(--primary), var(--accent));
+  box-shadow:0 10px 24px #6c63ff38;
+}
+.btn-ghost{background:transparent}
+
+/* ================ PAGES CONTAINER =============== */
+.page{display:none; padding:36px 0}
+.page.active{display:block}
+
+/* ================== HOME ================== */
+.hero{
+  padding:64px 0 24px;
+  display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center;
+}
+@media (max-width: 980px){ .hero{grid-template-columns:1fr} }
+.kicker{color:var(--success); font-weight:800; letter-spacing:.16em; font-size:.8rem}
+.hero h1{
+  font-size: clamp(2.2rem, 3.6vw, 3.6rem);
+  line-height:1.08; margin:10px 0 14px;
+  background:linear-gradient(135deg,#fff 20%, #b9c1ff 60%, #ffd3f0 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero p{color:#c7cbed; font-size:1.05rem}
+.hero-cta{display:flex; gap:14px; margin-top:22px; flex-wrap:wrap}
+.badges{display:flex; gap:12px; margin-top:18px; flex-wrap:wrap}
+.badge{
+  border:1px solid var(--border); background:var(--glass); color:#dfe3ff; padding:8px 12px; border-radius:999px; font-weight:600; font-size:.85rem;
+}
+.hero-ill{
+  position:relative; isolation:isolate;
+  border-radius:22px; overflow:hidden; border:1px solid var(--border); background:#0f122b; box-shadow:var(--shadow);
+}
+.hero-ill img{display:block; width:100%; height:auto}
+.hero-ill::after{
+  content:""; position:absolute; inset:auto -20% -20% -20%;
+  height:50%; background: radial-gradient(60% 140% at 50% 0%, #6c63ff2e, transparent 70%);
+  filter: blur(20px); z-index:0;
+}
+
+/* Feature cards */
+.grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:36px}
+@media (max-width: 980px){ .grid-3{grid-template-columns:1fr} }
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border:1px solid var(--border); border-radius: var(--radius);
+  padding:22px; box-shadow:var(--shadow); position:relative; overflow:hidden;
+}
+.card:hover{transform: translateY(-4px); transition:.2s ease transform}
+.card .icon{
+  width:46px;height:46px; border-radius:12px; display:grid; place-items:center; margin-bottom:12px;
+  background: linear-gradient(135deg, var(--primary-2), var(--primary));
+  box-shadow:0 10px 22px #5b8dee33;
+}
+
+/* ================ DASHBOARD ================= */
+.section-head{display:flex; align-items:center; justify-content:space-between; margin-bottom:14px}
+.section-head h2{margin:0;font-size:1.6rem}
+.dashboard{
+  display:grid; grid-template-columns:1.05fr .95fr; gap:24px; align-items:flex-start;
+}
+@media (max-width: 1100px){ .dashboard{grid-template-columns:1fr} }
+
+.panel{
+  background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border:1px solid var(--border); border-radius: var(--radius); box-shadow:var(--shadow); overflow:hidden;
+}
+.panel-header{
+  padding:18px 20px; background: linear-gradient(135deg, #2a2f55, #1b1e3c); border-bottom:1px solid var(--border);
+  display:flex; align-items:center; justify-content:space-between;
+}
+.panel-header h3{margin:0;font-size:1.05rem}
+.panel-body{padding:20px}
+
+.form-grid{
+  display:grid; grid-template-columns:repeat(2,1fr); gap:14px;
+}
+.form-grid .full{grid-column:1/-1}
+.label{display:block; font-weight:700; font-size:.9rem; color:#cfd6ff; margin-bottom:6px}
+.input, .select, textarea.input{
+  width:100%; background:#0f1226; border:1px solid #2a2e57; color:#e9ecff;
+  padding:12px 12px; border-radius:12px; outline:none; transition:border .15s ease, box-shadow .15s ease;
+}
+.input:focus, .select:focus, textarea.input:focus{border-color:#5b8dee; box-shadow:0 0 0 3px #5b8dee33}
+.helper{color:#98a0d9; font-size:.82rem; margin-top:4px}
+.inline-actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:8px}
+
+.kpi{
+  display:grid; grid-template-columns:1fr; gap:14px;
+}
+.kpi-card{
+  display:flex; gap:14px; align-items:flex-start; padding:16px; background:#0f1226; border:1px solid #2a2e57; border-radius:14px;
+}
+.kpi-card .kpi-icon{
+  min-width:44px;height:44px;border-radius:12px; display:grid; place-items:center;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+.kpi-meta{flex:1}
+.kpi-title{font-weight:700; margin-bottom:6px}
+.kpi-value{font-size:1.8rem; font-weight:800; letter-spacing:.3px}
+.kpi-desc{color:#aeb6e7; font-size:.9rem}
+
+.progress{
+  width:100%; height:10px; background:#1a1f3f; border-radius:999px; overflow:hidden; margin-top:8px;
+}
+.progress > span{display:block; height:100%; width:0; background:linear-gradient(90deg, var(--success), #5b8dee); transition:width .5s ease}
+
+/* ============== LOGIN / SIGNUP (glass) ============== */
+.auth-wrap{
+  display:grid; grid-template-columns:1.1fr .9fr; gap:24px; align-items:center;
+}
+@media (max-width: 1000px){ .auth-wrap{grid-template-columns:1fr} }
+.glass{
+  background:rgba(255,255,255,0.06); border:1px solid var(--border); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow);
+  backdrop-filter: blur(8px) saturate(160%);
+}
+.input-wrap{position:relative}
+.input-wrap i{
+  position:absolute; left:12px; top:50%; transform:translateY(-50%); color:#9aa2db
+}
+.input-with-icon{padding-left:40px}
+
+/* ============== CONTACT ============== */
+.contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:24px}
+@media (max-width: 1000px){ .contact-grid{grid-template-columns:1fr} }
+.info-item{display:flex; gap:14px; align-items:flex-start; margin:10px 0}
+.info-item i{color:var(--success)}
+
+/* ============= TOAST / LOADING ============= */
+.toast{
+  position:fixed; right:18px; bottom:18px; padding:12px 14px; border-radius:12px; background:#0f1226; border:1px solid #2a2e57; color:#dfe3ff; box-shadow:var(--shadow); display:none; z-index:60;
+}
+.toast.show{display:block; animation:fadeIn .2s ease}
+@keyframes fadeIn{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+.loader{
+  width:18px;height:18px;border-radius:50%; border:3px solid #ffffff33; border-top-color:#fff; animation:spin .8s linear infinite; display:inline-block; vertical-align:middle
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.small{font-size:.88rem;color:#aeb6e7}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo"><i class="fa-solid fa-brain"></i></div>
+      Smart Study Buddy
+    </div>
+    <nav class="navlinks">
+      <a href="#" data-page="home" class="link">Home</a>
+      <a href="#" data-page="dashboard" class="link">Dashboard</a>
+      <a href="#" data-page="features" class="link">Features</a>
+      <a href="#" data-page="contact" class="link">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="btn btn-ghost" data-page="login">Log in</button>
+      <button class="btn btn-primary" data-page="signup">Sign up</button>
+    </div>
+  </div>
+</header>
+
+<main class="page active" id="home">
+  <div class="container">
+    <section class="hero">
+      <div>
+        <div class="kicker">AI-POWERED STUDY PLANNER</div>
+        <h1>Study smarter, progress faster, and predict your success.</h1>
+        <p>Get personalized hour recommendations, priority scores, and next-topic suggestions powered by your trained ML model.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-page="dashboard"><i class="fa-solid fa-rocket"></i> Get Started</button>
+          <button class="btn" data-page="features"><i class="fa-solid fa-bolt"></i> Explore Features</button>
+        </div>
+        <div class="badges">
+          <div class="badge"><i class="fa-solid fa-shield-check"></i> Secure</div>
+          <div class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i> ML Inside</div>
+          <div class="badge"><i class="fa-solid fa-gauge-high"></i> Fast Results</div>
+        </div>
+      </div>
+      <div class="hero-ill">
+        <img alt="Learning Illustration"
+             src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1600&auto=format&fit=crop" />
+      </div>
+    </section>
+
+    <section class="grid-3">
+      <div class="card">
+        <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>Predict Marks</h3>
+        <p class="small">Estimate your expected score based on your inputs and historic performance.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fa-solid fa-clock"></i></div>
+        <h3>Hours Recommendation</h3>
+        <p class="small">Know exactly how many hours to put in to hit your target bands.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>Priority & Next Topic</h3>
+        <p class="small">Focus where it matters most and keep momentum with the next best topic.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="page" id="dashboard">
+  <div class="container">
+    <div class="section-head">
+      <h2>Dashboard</h2>
+      <span class="small"><i class="fa-regular fa-circle-question"></i> Your inputs are sent to your Flask API running on the same host.</span>
+    </div>
+
+    <div class="dashboard">
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Enter Study Details</h3>
+          <button class="btn btn-ghost" id="resetForm"><i class="fa-solid fa-rotate"></i> Reset</button>
+        </div>
+        <div class="panel-body">
+          <form id="studyForm">
+            <div class="form-grid">
+              <div>
+                <label class="label">Subject</label>
+                <select class="select" id="subject" name="subject" required>
+                  <option value="">Select subject</option>
+                  <option>Math</option>
+                  <option>CS</option>
+                  <option>Physics</option>
+                  <option>Economics</option>
+                </select>
+                <div class="helper">Use labels exactly like in your training data.</div>
+              </div>
+
+              <div>
+                <label class="label">Topic</label>
+                <input class="input" id="topic" name="topic" placeholder="e.g., Quadratic Equations" required />
+              </div>
+
+              <div>
+                <label class="label">Difficulty (1–10)</label>
+                <input class="input" type="number" id="difficulty_level" name="difficulty_level" min="1" max="10" required />
+              </div>
+
+              <div>
+                <label class="label">Hours Spent</label>
+                <input class="input" type="number" step="0.1" id="hours_spent" name="hours_spent" required />
+              </div>
+
+              <div>
+                <label class="label">Attention Span (1–10)</label>
+                <input class="input" type="number" id="attention_span" name="attention_span" min="1" max="10" required />
+              </div>
+
+              <div>
+                <label class="label">Study Method</label>
+                <select class="select" id="study_method" name="study_method" required>
+                  <option value="">Select</option>
+                  <option>Reading</option>
+                  <option>Video Lecture</option>
+                  <option>Notes</option>
+                  <option>Mock Test</option>
+                  <option>Practice</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="label">Days Left for Exam</label>
+                <input class="input" type="number" id="days_left_for_exam" name="days_left_for_exam" required />
+              </div>
+
+              <div>
+                <label class="label">Past Performance (%)</label>
+                <input class="input" type="number" id="past_performance" name="past_performance" min="0" max="100" required />
+              </div>
+
+              <div class="full">
+                <label class="label">Other Notes (optional)</label>
+                <textarea class="input" rows="3" id="notes" placeholder="Any extra context you want to log…"></textarea>
+              </div>
+            </div>
+
+            <div class="inline-actions">
+              <button type="button" class="btn btn-primary" id="btnPredictAll"><i class="fa-solid fa-gears"></i> Predict All</button>
+              <button type="button" class="btn" data-endpoint="marks" id="btnMarks"><i class="fa-solid fa-chart-column"></i> Marks</button>
+              <button type="button" class="btn" data-endpoint="hours" id="btnHours"><i class="fa-solid fa-clock"></i> Hours</button>
+              <button type="button" class="btn" data-endpoint="priority" id="btnPriority"><i class="fa-solid fa-ranking-star"></i> Priority</button>
+              <button type="button" class="btn" data-endpoint="next_topic" id="btnNext"><i class="fa-solid fa-forward"></i> Next Topic</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h3>AI Predictions</h3>
+          <div class="small" id="status"><span class="loader" style="display:none"></span> <span id="statusText">Idle</span></div>
+        </div>
+        <div class="panel-body">
+          <div class="kpi">
+            <div class="kpi-card" id="cardPriority">
+              <div class="kpi-icon"><i class="fa-solid fa-ranking-star"></i></div>
+              <div class="kpi-meta">
+                <div class="kpi-title">Priority</div>
+                <div class="kpi-value" id="valPriority">—</div>
+                <div class="kpi-desc">Where to focus first based on difficulty & time left.</div>
+                <div class="progress"><span id="barPriority"></span></div>
+              </div>
+            </div>
+
+            <div class="kpi-card" id="cardHours">
+              <div class="kpi-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="kpi-meta">
+                <div class="kpi-title">Recommended Hours</div>
+                <div class="kpi-value" id="valHours">—</div>
+                <div class="kpi-desc">Optimal study time to reach your goal.</div>
+                <div class="progress"><span id="barHours"></span></div>
+              </div>
+            </div>
+
+            <div class="kpi-card" id="cardMarks">
+              <div class="kpi-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div class="kpi-meta">
+                <div class="kpi-title">Predicted Marks</div>
+                <div class="kpi-value" id="valMarks">—</div>
+                <div class="kpi-desc">Expected score given your current metrics.</div>
+                <div class="progress"><span id="barMarks"></span></div>
+              </div>
+            </div>
+
+            <div class="kpi-card" id="cardNext">
+              <div class="kpi-icon"><i class="fa-solid fa-forward"></i></div>
+              <div class="kpi-meta">
+                <div class="kpi-title">Next Best Topic</div>
+                <div class="kpi-value" id="valNext">—</div>
+                <div class="kpi-desc">What to pick up after this topic.</div>
+                <img alt="Next topic illustration" style="width:100%;border-radius:12px;margin-top:8px;opacity:.95"
+                     src="https://storyset.com/illustration/online-learning/bro#8D8DFFFF&hide=&animate=" />
+              </div>
+            </div>
+          </div>
+
+          <div class="small" style="margin-top:6px;opacity:.9">Tip: Make sure **Subject** matches your model's training labels exactly (e.g., <b>Math</b>, not "maths").</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="features">
+  <div class="container">
+    <div class="section-head">
+      <h2>Features</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon"><i class="fa-solid fa-robot"></i></div>
+        <h3>AI Tutor</h3>
+        <p class="small">Context-aware hints and explanations as you study.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fa-solid fa-shapes"></i></div>
+        <h3>Adaptive Plans</h3>
+        <p class="small">Plans adjust with your inputs & predicted outcomes.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+        <h3>Export & Save</h3>
+        <p class="small">Save predictions to your DB (handled in Flask).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="login">
+  <div class="container auth-wrap">
+    <div class="glass">
+      <h2 style="margin-top:0">Welcome back</h2>
+      <p class="small">Log in to access your dashboard & history.</p>
+      <form id="loginForm">
+        <div class="form-grid">
+          <div class="full input-wrap">
+            <label class="label">Email</label>
+            <i class="fa-regular fa-envelope"></i>
+            <input class="input input-with-icon" type="email" id="loginEmail" required placeholder="you@example.com">
+          </div>
+          <div class="full input-wrap">
+            <label class="label">Password</label>
+            <i class="fa-solid fa-lock"></i>
+            <input class="input input-with-icon" type="password" id="loginPassword" required placeholder="••••••••">
+          </div>
+        </div>
+        <div class="inline-actions">
+          <button type="submit" class="btn btn-primary">Log in</button>
+          <button type="button" class="btn" data-page="signup">Create account</button>
+        </div>
+      </form>
+    </div>
+    <div class="hero-ill">
+      <img alt="Login Illustration" src="https://undraw.co/api/illustrations/random?search=login" />
+    </div>
+  </div>
+</section>
+
+<section class="page" id="signup">
+  <div class="container auth-wrap">
+    <div class="hero-ill" style="order:2">
+      <img alt="Register Illustration" src="https://undraw.co/api/illustrations/random?search=register" />
+    </div>
+    <div class="glass" style="order:1">
+      <h2 style="margin-top:0">Create your account</h2>
+      <p class="small">It's fast — start predicting in seconds.</p>
+      <form id="signupForm">
+        <div class="form-grid">
+          <div class="full input-wrap">
+            <label class="label">Full Name</label>
+            <i class="fa-regular fa-user"></i>
+            <input class="input input-with-icon" id="signupName" required placeholder="Alex Johnson">
+          </div>
+          <div class="full input-wrap">
+            <label class="label">Email</label>
+            <i class="fa-regular fa-envelope"></i>
+            <input class="input input-with-icon" type="email" id="signupEmail" required placeholder="you@example.com">
+          </div>
+          <div class="full input-wrap">
+            <label class="label">Password</label>
+            <i class="fa-solid fa-lock"></i>
+            <input class="input input-with-icon" type="password" id="signupPassword" required placeholder="Create a password">
+          </div>
+        </div>
+        <div class="inline-actions">
+          <button type="submit" class="btn btn-primary">Sign up</button>
+          <button type="button" class="btn" data-page="login">I have an account</button>
+        </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <h2>Contact</h2>
+      <span class="small">We'll get back within 1–2 business days.</span>
+    </div>
+    <div class="contact-grid">
+      <div class="glass">
+        <h3 style="margin-top:0">Get in touch</h3>
+        <div class="info-item"><i class="fa-solid fa-envelope"></i><div>support@smartstudybuddy.com</div></div>
+        <div class="info-item"><i class="fa-solid fa-phone"></i><div>+1 (555) 123-4567</div></div>
+        <div class="info-item"><i class="fa-solid fa-location-dot"></i><div>Knowledge City, 123 Education St</div></div>
+        <img alt="Contact Illustration" style="width:100%;border-radius:16px;margin-top:12px"
+             src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1600&auto=format&fit=crop">
+      </div>
+      <div class="glass">
+        <form id="contactForm">
+          <div class="form-grid">
+            <div>
+              <label class="label">Your Name</label>
+              <input class="input" id="contactName" required placeholder="Your name">
+            </div>
+            <div>
+              <label class="label">Email</label>
+              <input class="input" type="email" id="contactEmail" required placeholder="you@example.com">
+            </div>
+            <div class="full">
+              <label class="label">Subject</label>
+              <input class="input" id="contactSubject" placeholder="How can we help?">
+            </div>
+            <div class="full">
+              <label class="label">Message</label>
+              <textarea class="input" id="contactMessage" rows="5" placeholder="Write your message…"></textarea>
+            </div>
+          </div>
+          <div class="inline-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button type="reset" class="btn">Clear</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="margin-top:40px;border-top:1px solid var(--border)">
+  <div class="container" style="padding:24px 0; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap">
+    <div class="small">© 2025 Smart Study Buddy</div>
+    <div style="display:flex; gap:12px">
+      <a class="badge" href="#" data-page="home">Home</a>
+      <a class="badge" href="#" data-page="dashboard">Dashboard</a>
+      <a class="badge" href="#" data-page="features">Features</a>
+      <a class="badge" href="#" data-page="contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span id="toastMsg">Saved</span></div>
+
+<script>
+/* ---------- Navigation: SPA-style pages ---------- */
+const pages = ["home","dashboard","features","login","signup","contact"];
+const showPage = (id) => {
+  pages.forEach(p => document.getElementById(p).classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+};
+document.querySelectorAll("[data-page]").forEach(el=>{
+  el.addEventListener('click', e=>{
+    e.preventDefault();
+    const id = el.getAttribute('data-page');
+    if(pages.includes(id)) showPage(id);
+  });
+});
+
+/* ---------- Toast helper ---------- */
+function toast(msg){
+  const t=document.getElementById('toast'); const m=document.getElementById('toastMsg');
+  m.textContent=msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 2000);
+}
+
+/* ---------- Dashboard: collect form data ---------- */
+function getPayload(){
+  return {
+    subject: document.getElementById('subject').value.trim(),
+    topic: document.getElementById('topic').value.trim(),
+    difficulty_level: Number(document.getElementById('difficulty_level').value),
+    hours_spent: Number(document.getElementById('hours_spent').value),
+    attention_span: Number(document.getElementById('attention_span').value),
+    study_method: document.getElementById('study_method').value.trim(),
+    days_left_for_exam: Number(document.getElementById('days_left_for_exam').value),
+    past_performance: Number(document.getElementById('past_performance').value)
+  };
+}
+
+/* ---------- Update Results UI ---------- */
+function setStatus(loading, text){
+  const loader = document.querySelector('#status .loader');
+  const label = document.getElementById('statusText');
+  loader.style.display = loading ? 'inline-block' : 'none';
+  label.textContent = text || (loading ? 'Working…' : 'Idle');
+}
+function pct(n){ return Math.max(0, Math.min(100, Number(n) || 0)); }
+
+function updateCard(id, value, barPct){
+  document.getElementById('val'+id).textContent = value;
+  const span = document.getElementById('bar'+id);
+  if(span){ span.style.width = (pct(barPct)) + '%'; }
+}
+
+/* ---------- Backend calls ---------- */
+async function callAPI(path, payload){
+  try {
+  // Ensure we're using full URL for API calls
+    const fullPath = path.startsWith('http') ? path : `http://127.0.0.1:5000${path}`;
+    console.log('Calling API:', path, 'with payload:', payload);
+    
+    const response = await fetch(path, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(payload)
+    });
+
+    console.log('Response status:', response.status);
+    
+    if (!response.ok) {
+      const errorText = await response.text();
+      console.error('API error response:', errorText);
+      throw new Error(`Server returned ${response.status}: ${errorText}`);
+    }
+    
+    const data = await response.json();
+    console.log('API response data:', data);
+    return data;
+  } catch (error) {
+    console.error('Failed to call API:', error);
+    throw new Error(`API call failed: ${error.message}`);
+  }
+}
+
+/* Predict All orchestrator */
+async function predictAll(){
+  setStatus(true, 'Predicting…');
+  const data = getPayload();
+  try{
+    // Parallel calls for speed
+    const [priority, hours, marks, nextT] = await Promise.all([
+      callAPI('http://127.0.0.1:5000/predict_priority', data),
+      callAPI('http://127.0.0.1:5000/predict_hours', data),
+      callAPI('http://127.0.0.1:5000/predict_marks', data),
+      callAPI('http://127.0.0.1:5000/predict_next_topic', data)
+    ]);
+
+    // Priority
+    const priorityLabel = priority.priority_score || '—';
+    // Assign a score based on the label for the progress bar
+    let priorityScore = 0;
+    if (priorityLabel === 'High') priorityScore = 85;
+    else if (priorityLabel === 'Medium') priorityScore = 55;
+    else if (priorityLabel === 'Low') priorityScore = 30;
+    updateCard('Priority', priorityLabel, priorityScore);
+
+    // Hours
+    const hrs = Number(hours.recommended_hours).toFixed(1);
+    updateCard('Hours', `${hrs} hrs`, Math.min(100, (hrs / 12) * 100)); // Assuming 12 hours is max for progress bar
+
+    // Marks
+    const mk = Number(marks.predicted_marks).toFixed(0);
+    updateCard('Marks', `${mk}%`, mk);
+
+    // Next Topic
+    const nextTopicLabel = nextT.next_best_topic || '—';
+    document.getElementById('valNext').textContent = nextTopicLabel;
+
+    setStatus(false, 'Done');
+    toast('Predictions updated');
+  }catch(err){
+    setStatus(false, 'Error');
+    console.error(err);
+    toast('Error: Check console');
+  }
+}
+
+/* Individual prediction calls */
+async function predictOne(endpoint){
+  setStatus(true, 'Predicting…');
+  const data = getPayload();
+  try{
+   const res = await callAPI('http://127.0.0.1:5000/predict_'+endpoint, data);
+    switch(endpoint){
+      case 'priority':
+        const priorityLabel = res.priority_score || '—';
+        let priorityScore = 0;
+        if (priorityLabel === 'High') priorityScore = 85;
+        else if (priorityLabel === 'Medium') priorityScore = 55;
+        else if (priorityLabel === 'Low') priorityScore = 30;
+        updateCard('Priority', priorityLabel, priorityScore);
+        break;
+      case 'hours':
+        const hrs = Number(res.recommended_hours).toFixed(1);
+        updateCard('Hours', `${hrs} hrs`, Math.min(100, (hrs / 12) * 100));
+        break;
+      case 'marks':
+        const mk = Number(res.predicted_marks).toFixed(0);
+        updateCard('Marks', `${mk}%`, mk);
+        break;
+      case 'next_topic':
+        document.getElementById('valNext').textContent = res.next_best_topic || '—';
+        break;
+    }
+    setStatus(false, 'Done');
+    toast(`${endpoint.replace('_',' ')} updated`);
+  }catch(err){
+    setStatus(false, 'Error');
+    console.error(err);
+    toast('Error: Check console');
+  }
+}
+
+/* ---------- Event listeners ---------- */
+document.getElementById('btnPredictAll').addEventListener('click', predictAll);
+document.querySelectorAll('[data-endpoint]').forEach(btn => {
+  btn.addEventListener('click', e => {
+    const endpoint = e.target.getAttribute('data-endpoint');
+    predictOne(endpoint);
+  });
+});
+
+document.getElementById('resetForm').addEventListener('click', () => {
+  document.getElementById('studyForm').reset();
+  ['Priority','Hours','Marks','Next'].forEach(id => {
+    document.getElementById('val'+id).textContent = '—';
+    const span = document.getElementById('bar'+id);
+    if(span) span.style.width = '0';
+  });
+  setStatus(false, 'Reset');
+  toast('Form reset');
+});
+
+// Form submissions
+document.getElementById('loginForm').addEventListener('submit', e=>{
+  e.preventDefault(); toast('Login submitted (demo)');
+});
+document.getElementById('signupForm').addEventListener('submit', e=>{
+  e.preventDefault(); toast('Signup submitted (demo)');
+});
+document.getElementById('contactForm').addEventListener('submit', e=>{
+  e.preventDefault(); toast('Message sent (demo)');
+});
+
+// Initialize progress bars
+['Priority','Hours','Marks'].forEach(id => {
+  const span = document.getElementById('bar'+id);
+  if(span) span.style.width = '0';
+});
+</script>
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+		webhookUrl: 'https://yashsaini224.app.n8n.cloud/webhook/513fca44-10fa-491b-adc0-5bfd896cf591/chat'
+	});
+</script>
+</body>
+</html>
